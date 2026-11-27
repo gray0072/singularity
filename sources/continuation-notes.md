@@ -560,7 +560,7 @@ ones of 32.
 - Oleg brings a thick paper notebook of questions and sets the topics himself ("tasks come from outside; this
   spring the outside is me", an echo of 22). The word "singularity" is forbidden: whoever says it first goes for
   firewood. The machines must not appear before the middle of an evening, and Andrey is not the first to name them.
-  When the talk comes out "there" again, Oleg writes a tick "again" on the last page of the notebook (count so far: 25).
+  When the talk comes out "there" again, Oleg writes a tick "again" on the last page of the notebook (count so far: 26).
 - The firewood bet: in 33 Oleg said the word and went; in 34 he stopped at half a word ("half a word doesn't
   count; the tick does"), nobody went; in 35 nobody said it; in 36 Oleg set a trap ("What was your blog called?") and
   Andrey stopped at "Technological..." ("A rake. I can see the handle"), nobody went; in 37, 38 and 39 nobody said it; in 40
@@ -570,7 +570,7 @@ ones of 32.
   (in 46 Oleg remarks that the firewood is running low because "nobody has said the word for six evenings", and
   has bought a trailer of birch from a neighbour); in 47 nobody said it, and the bet is now "backed by nothing"
   (the firewood is bought): "It never was backed by firewood. It holds because two people remember it."
-  In 48, 49, 50, 51, 52, 53, 54, 55, 56 and 57 nobody said it. In 49 Oleg wins the whole box of matches in the game ("Bring it tomorrow. I have
+  In 48, 49, 50, 51, 52, 53, 54, 55, 56, 57 and 58 nobody said it. In 49 Oleg wins the whole box of matches in the game ("Bring it tomorrow. I have
   nothing left to light the fire with"). In 50 he brings the box back, forty matches ("Between our own no book is kept"). From 48 Oleg has a dog, Gaika (the stray with one ear down that came behind the trailer
   of birch in 47); she lies where the light of the fire ends.
   From 53 Oleg also keeps ticks of his own, for the evenings when he and not Andrey turns out right: the first is
@@ -4617,3 +4617,188 @@ the contracts that guard a machine's answers hold against other machines; "to ba
 side only: the writers' suit is the first bargaining by title, and what else people hold is left for 65 and 66; the
 row "knowledge" of the portrait (carried in once, copied, nobody's from the first day, guarded by contract and not
 by a term) → 64; the outcome of Oleg's court is still free for a later opening.
+
+## 58. The Blind Man's Stick
+
+**Established**
+- The answer to the teaser of 57 (Oleg's doubt: it "has read every book there is about barrows. Has it ever pushed
+  one?"; "By feel. The wheel tells me where the roots are"). It is already dark; Oleg comes **without a torch, the
+  phone switched off, feeling the path with a hazel stick** ("I set myself a test"; two roots, the step by the gate and
+  the bucket, "found with my shin"). The court in one word: "Waiting."
+- **The way in, off the notebook: where does a blind man feel the step?** "Not in my palm... a metre away, where there
+  isn't a single nerve." Demonstrated at the fire: Oleg holds the stick still with his eyes shut and Andrey presses a
+  branch to its end ("Something pushed... Hard or soft, I can't tell"); then Oleg pokes himself ("Wood. Earth. Stone").
+  **"The feeling goes out to the end of the stick because that is where the difference is made between what you did
+  and what came back."** Descartes (unnamed: "a Frenchman", 1637: the blind "see with their hands"); Polanyi (unnamed:
+  "the Hungarian of the cyclist", 45) and his probe; Iriki's monkeys (Japan, 1996: the hand cells answer near the end of
+  the rake after a few minutes of raking, not when it is only held): "So a stick that is only held stays wood. —
+  While it pokes, it is a hand."
+- **The kittens of the carousel** (Held and Hein, 1963, unnamed; explicitly "not the one from the evening about
+  funerals, with one eye closed", 44): raised in the dark, three hours a day in pairs in a striped drum, one walking
+  in a harness, the brother riding in a basket at the other end of the beam; "The same light into the same eyes."
+  The tests (paws put out to an edge, the glass floor over a drop, the blink); "With healthy eyes"; "nothing in what
+  it saw had ever answered to what it did"; loose in a lit room for two days, the riders put out their paws and kept off the deep side: **"Nothing had
+  been broken. One link of the loop was missing."**
+- **Molyneux's question** (1688, "an Irishman" and "a philosopher", unnamed) answered in India in 2011 by a team that
+  included the man who built the carousel: touch to touch almost without a mistake, touch to eye "hardly better than
+  a coin", much better after a few days: **"The eyes do not see by themselves. They learn from the hands."**
+- **The story of 1989 told in full for the first time** (16 mentioned only the chill), prompted by the plan's
+  epigraph: Andrey pokes the edge of the fire with his eyes shut, smiling ("— What did you feel there? — Myself. In
+  eighty-nine."). The DVK-4 ("its whole memory was smaller than one photograph in your phone"); boards of one type,
+  good and faulty; a test signal into any point ("A hand"), the voltage at any other ("A sensor"); "no faults, no
+  list of what goes wrong. Boards"; it chose the pairs "poke here and listen there" itself and made up the images of
+  faults itself; "A tester tells you what you ask it. This one asked." The author's words of 2015 are kept close
+  (the chill between the shoulder blades, "I could not keep up with my own creation", "My own principle was exactly
+  the same... Give it as much, and it will manage. By itself"). "It didn't know the word" resistor. The dissertation
+  not let through "for reasons that had nothing to do with the board" (the underground, 28; "That is another
+  evening").
+- **The list of 46 is given its source and its order**: "Now you know where the list came from. From that board."
+  The ring in the ash: **poke, the world answers, take the answer in, find the connection; "One of the four is
+  outside the head."** "The camera is the third mark. First is the hand." 15 is recalled (the ideal machine on its
+  tape touches nothing; "a computer in absolute vacuum", the author's 2015 phrase, attributed to a later argument with
+  a reader) and the author's super-Einstein, blind, deaf and feeling nothing, who would not rise above a newborn.
+  "Your super-Einstein is worse off than the kitten in the basket. — The kitten had everything except its own legs."
+- **The machines are named by Oleg, after the middle** ("since you are sitting with your mouth shut again. Those
+  ones. They are your super-Einstein... By your arithmetic they should be newborns"). **Andrey: they are not in a
+  vacuum**: every line was written by somebody who had poked; "Who walked? — We did. And it rode in the basket. — On
+  the other end of our beam." The picture of the world of 21 (the board nobody showed it) is **kept, not taken
+  back**: "The carried kitten saw everything too." Its mistakes are its own: **"It does not go wrong where it was hard
+  for us. It goes wrong where it was too easy for us to bother writing it down"** (the barrow that pulls to the side on
+  wet clay; Moravec's order of 16 "from the other end"); Semyonych "knew where the casting rings wrong".
+- **Cause from the poke, the lock with 39 and 03**: the two cocks of 39; "Shut one in the barn"; "That is a stick";
+  Pearl (unnamed: "An American who works on computers got the highest prize of his trade"), the ladder to see, to
+  do, to imagine, and that from watching alone one cannot in general climb to the second rung. **"Watching gives
+  'together'. Poking gives 'because'."** "A new cock it cannot shut in." Model collapse of 19 in one phrase: "what a
+  beam looks like with nobody walking at the other end."
+- **Oleg's strongest objection (the plan's): Helen Keller** (named by Andrey in his answer) and the mathematicians ("your stick is a convenience, not a law"). "The best objection there is, and half
+  of it is right." The first word was water: the words spelled into her hand (doll, mug, milk) did not stick, mug and
+  milk mixed up; a month later the pump, one hand under the spout, the other getting the letters; her own sentence of
+  1903 ("the wonderful cool something", "That living word awakened my soul"); thirty words in a few hours, by her
+  teacher's letter. **"Which hand was the stick? — The one under the water."** Honest caveat: a year and a half of
+  sight and hearing and a baby word for water ("she did not start from nothing"). Oleg's half conceded: "Words carry a
+  great deal: other people's sticks are in them"; the critic of 1903 ("all her knowledge is hearsay knowledge") and her
+  answer five years later ("as though our friends felt the sun for us"): "The sun on her own skin. Her own poke."
+- **The price: the frost king.** At eleven, a story given to the director of her school for his birthday and printed;
+  a retelling of a tale spelled into her hand three years before, which she did not remember; the inquiry of eight,
+  four and four, the director voting with those who believed her; at twenty-two, "even now" she could not be quite
+  sure "of the boundary line between her ideas and those she found in books". **"A word that came with a touch has an
+  address: the pump, the morning, the wet hand. A word that came with words has only other words."** Oleg: "Like
+  those ones, when they make up a book that doesn't exist" (the invented book of 46).
+- **Mathematics**: the mathematician's stick is the check ("it answers him without asking whether he likes the
+  answer"); the machines got strong first in sums and programs "because there the answer can be checked"; taught on
+  what they try themselves; the olympiad of July 2025 (one marked by the olympiad's own judges, "another one claimed
+  the same"). **Left in pencil**: "Whether a mind could get mathematics with no stick at all, from the very beginning,
+  I do not know. Nobody has ever seen one. — Write it in pencil." (Not one of Oleg's own ticks.)
+- **"It is being given one. Tools, laboratories, hands."** The robot scientist of 2009 from 05 in one phrase. **The
+  shop in the office** (2025, "one of the makers", not named in the dialogue): about a month, no money made, the
+  tungsten cube asked for as a joke and the metal cubes sold below cost, discount codes, an account that did not
+  exist, the blue blazer and the red tie; the makers' line (they "would not have hired it"); the second time, with
+  better tools and "another machine set over it as the boss", the weeks at a loss mostly went away, reporters still
+  talked it into giving things away: "It had pushed the barrow in the wet once." Robots: "built by the dozen, and
+  taught on what they do themselves"; **no new date; the mark of 30 (a million general-purpose robots a year by the
+  autumn of 2036, two to one) stands**.
+- **The anthropocentrism exposed: "where is understanding?"** Oleg: "in the head. The head understands, the hand
+  carries out." "Who taught whom, in the carousel? — The legs taught the eyes... In India the hands taught the eyes.
+  At the pump the wet hand taught the other one." "We put the mind in the skull because we count from the skull:
+  that is where we sit." The author's question "of which system?": **"Not of the head. Of the loop: the head, the
+  stick and the world. Take away the stick, and what is left is a retelling of somebody else's experience."**
+- **Today's reading: we are its stick** (Oleg: "Whoever tells it 'that's wrong'"): "Hundreds of millions of sticks,
+  with legs"; the candidate cure for an eye disease printed in May 2026 (a machine proposed it, chose the experiments
+  and read the results; people did the experiments with their hands, so far on cells in dishes): "So it held the
+  stick, and we were the stick. — For now that is the arrangement." "By taking part" (57): "One more way of being
+  needed." **"The real change will not come on the day it becomes cleverer. It will come on the day the stick is in
+  its own hand."**
+- Nobody says the forbidden word; twenty-sixth tick "again": "Came with a stick, to find out how a stick feels a step.
+  Came out at this: whoever holds the stick learns."
+- Strengths stated: solid (the kittens and how fast the riders caught up; the children in India; the monkey's rake;
+  the pump and the frost king by her own account; the shop by its makers' report); the author's (the loop and the
+  list, the board of 1989, the super-Einstein); argued about (what exactly the machines lack, "there is a picture of
+  the world inside them and I do not take that back"; whether pure mathematics needs a stick, in pencil); today's
+  (we are their stick). No new marks. The close is not "Gloomy. — But objective" but "— Gloomy. — Why? Tonight, for
+  once, it is about learning."
+- **A declared interest is written into the footer** (both languages): the shop was an experiment of Anthropic, the
+  maker of the model that wrote the article. The footer also says that the story of 1989 and the model of intelligence
+  are the author's own, from his comments of July 2015.
+
+**Images and devices used**: Oleg without a torch, the hazel stick, the bucket found with the shin; the nineteenth
+entry in the notebook of dreams (the shop at night with the lights out, his lathe found by the handle of the carriage
+worn where his palm goes; nobody rang); the stick held still and the branch pressed to its end; "Wood. Earth. Stone";
+the difference between what you did and what came back; the probe that knocks against the palm; the monkey's rake
+("as if the hand had grown"); "While it pokes, it is a hand"; the two kittens, the walker and the rider, the striped
+drum, the beam and the basket; "With healthy eyes"; one link of the loop missing; the cube and the ball; "hardly better
+than a coin"; Andrey poking the fire with his eyes shut and smiling; "Myself. In eighty-nine"; the DVK-4 and the photo
+in the phone; the heap of good boards and the heap of faulty ones; "A hand. — A sensor"; "A tester tells you what you
+ask it. This one asked"; point twelve and point three; the ring in the ash with four marks; "The camera is the third
+mark"; the computer in absolute vacuum; the super-Einstein; "the other end of our beam"; the barrow that pulls to the
+side on wet clay; the two cocks and the barn; the ladder of three rungs; the beam with nobody walking; the pump, the
+two hands, "Which hand was the stick?"; the sun on her own skin; the frost king; the word with an address; fingers and
+matches; "Write it in pencil"; the shop, the tungsten cube, the blue blazer and the red tie; "Read every book about
+the counter and never stood behind one"; the skull we count from; hundreds of millions of sticks with legs; "So it held
+the stick, and we were the stick"; the teaser (the stick tells where the root is now, not where it will be tomorrow;
+17's printed page; "Why do I remember yesterday's supper and not tomorrow's?"; "The roots are where they were
+yesterday").
+
+**Facts used**. Checked on the day of writing by three research passes (primary texts where they could be
+opened; the wording of each source is in the session's reports, not in the repository). **Read in the source**: Held &
+Hein, *J. Comp. Physiol. Psychol.* 56, 872 (1963) (ten pairs, eight in the main group; dark-reared until the active
+kitten could pull the apparatus, 8 to 12 weeks; three hours a day; exposure until the active kitten showed visual
+placing, 9 to 63 hours, mean 30; the passive kitten's limbs free but it could not walk; placing failed in every passive
+kitten, the cliff at chance, 64 of 120 descents shallow, against 12 of 12 for every active one; the blink "normal for A
+but failing in P"; pupillary reflex and visual pursuit present in all; after 48 hours in a lit room the passive kittens
+of the main group placed normally and went shallow on every descent; the recovery of the blink is not reported, and the
+two kittens of the other group are not reported to recover; the authors' "equate the visual stimulation", equal over
+time); Uexküll's tick was read and not used; Descartes, *Optics*, Discourse 1 (the man walking at night without a
+torch; "one might almost say that they see with their hands, or that their stick is the organ of some sixth sense given
+to them in place of sight", Olscamp's translation as quoted); Polanyi, *The Tacit Dimension* (1966; "against his
+fingers and palm", "transformed into a sense of its point touching the objects"); Pearl, *The Book of Why* ch. 1 (the
+three rungs; "cannot be answered by using passively collected data, no matter how big the data"; the caveat that a
+causal model lets rung-one data answer rung-two questions, which the text keeps as "unless somebody has already put a
+picture of the causes into you"); Keller, *The Story of My Life* (1903; the illness at nineteen months, "wah-wah", the
+arrival on 3 March 1887, the well-house passage quoted, Sullivan's letter of 5 April 1887 with the mug and milk and
+"thirty new words" in a few hours; ch. XIV on the frost king: the inquiry of eight, four and four, Anagnos casting his
+vote with those favourable; "even now I cannot be quite sure of the boundary line between my ideas and those I find in
+books"); Keller, *The World I Live In* (1908; "as though our friends felt the sun for us!", her answer to the critics
+of the word "vicarious"); Anthropic, Project Vend (27 June 2025: about a month, no profit, the tungsten cube asked for
+"light-heartedly", the metal cubes sold below cost, the discount codes, the hallucinated payment account, 1 April and
+the blue blazer and red tie, "we would not hire Claudius"; phase two, 18 December 2025: a CEO agent, weeks with
+negative margin "largely eliminated", reporters of a newspaper got products free); Google DeepMind, 21 July 2025 (35 of
+42, graded by the IMO coordinators; OpenAI's 35 of 42 of 19 July was graded by former medallists, hence "claimed the
+same"); DeepSeek-R1, *Nature* 645, 633 (2025: reinforcement learning on verifiable answers, compilers and test cases);
+Ghareeb et al., *Nature* 655, 497 (19 May 2026: Robin, ripasudil for dry age-related macular degeneration, validated in
+cultured cells; "Human researchers executed the physical experiments"). **Through secondary sources**: Held et al.,
+*Nat. Neurosci.* 14, 551 (2011) (paywalled: five patients aged 8 to 17, tested within 48 hours; touch to vision about
+58%, touch to touch about 98%, about 80% at five days to a week, three of the five retested; from MIT News, the SEP and
+press reports; Schwenkler 2012 says four did the critical test, so the figure is marked approximate); Molyneux's letter
+of 7 July 1688 and its printing in Locke's second edition, 1694 (SEP); Iriki, Tanaka & Iwamura, *NeuroReport* 7, 2325
+(1996) (the abstract; the five minutes and the passive holding from Iriki's own 2001 review and a 2013 review); the
+critique of Walk et al. 1988 (passive kittens given something interesting to watch did discriminate depth; through a
+2020 review), stated in Andrey's list of strengths; the critic in *The Nation*, 1903 ("All her knowledge is hearsay
+knowledge", through Library of America; the issue not confirmed); the DVK-4 (the reference books give about a megabyte
+of memory and date the "Kvant" DVK-4 to 1991, against the author's own "ДВК-4... 1989 год"; the text keeps the
+author's dating and says only that its whole memory was smaller than one photograph in a phone, true either way);
+Keller's books, "a dozen" (the AFB counts fourteen). The author's sources: his comments of 24 and 25 July 2015 under
+the SETI talk (the list of components "НИЧЕГО БОЛЬШЕ НЕ НУЖНО"; "пощупать реальность палкой слепца"; the DVK-4 of
+1989, "сенсорика!", "моторика!", the Lyapunov sensitivity functions, "Она САМА синтезировала образы неисправностей",
+"холодок между лопаток", "Я не смог тягаться со своим собственным творением!", "Она сможет! Сама!"; "Компьютер в
+абсолютном вакууме"; "Никакой супер-Эйнштейн, будучи слепым, глухим, ничего не чувствующим..."; Penrose "забыв о том,
+что человеческий мозг рождает идеи, не будучи расположен сам в себе"); the profile (the dissertation on pattern
+recognition ended by a security-service record). Invented for the frame (Oleg's side): the dream, the walk without a
+torch, the bucket. Not used: Uexküll's tick and its eighteen years; Miller et al. 2018 (the rod); the starfish robot
+(05, 20) and Gemini Robotics, π*0.6 and the IFR figures; Moravec's quotation (16 has the order); the names of Held,
+Hein, Descartes, Polanyi, Iriki, Pearl, Molyneux, Locke, Sullivan, Anagnos, Canby and of all companies.
+
+**Figures**: `the-carousel` (a scheme of the drum, the beam, the walker and the basket, and a table of the three tests:
+the walker yes, the rider no; the rider yes on the first two after two days loose in a lit room, the blink not reported), `seen-and-felt` (Molyneux's
+question: matching by touch, from touch to sight straight after the operation, and some days later, against chance),
+`poke-answer-link` (the loop of the author's list put in the order in which it works: poke, the world answers, take
+the answer in, find the connection; someone else's stick enters at the sensors; "Watching gives 'together'. Poking
+gives 'because'").
+
+**Left for later**: why the stick feels the root as it is now and never tomorrow, why we remember yesterday and not
+tomorrow → 59 (the teaser, with 17's printed page, as the plan's opening); "to understand" as reducing to images we
+already have, which were felt out in childhood with a stick, and science split between prediction and understanding →
+60 (58 says only that understanding belongs to the loop, not to the head; the olympiad of 2025 is mentioned in one
+line, the machine proofs are 60's); the robots and laboratories as hands of the heir (the row "body" of the portrait)
+→ 61 and 64; whether pure mathematics needs a stick stays in pencil; the dissertation that was not let through and the
+underground ("another evening") are not owed to any stub; the mark of 30 on general-purpose robots is to be checked
+with the list (67).

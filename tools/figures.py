@@ -185,7 +185,7 @@ def skill_age_layers(lang):
             old="машинам всё ещё трудно", young="машины взяли первыми",
             axis=["10³", "10⁵", "10⁷", "10⁹ лет"]),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     x0, x1, lo, hi = 300, 720, 1e3, 1e9
     values = [5e8, 2e5, 5e3, 2.5e3]
@@ -566,7 +566,7 @@ def two_rulers_one_skill(lang):
                    left="Всё или ничего: верен весь ответ", right="Поразрядно: доля верных цифр",
                    x="размер модели →", y="оценка, %", leap="«скачок»", slope="склон"),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
 
     def digit(u):  # share of digits right as the model grows, u from 0 to 1
@@ -660,7 +660,7 @@ def machine_helper_time(lang):
                          ("Опытные программисты,\nсвои большие проекты", "METR 2025", 19)],
                    faster="◀ быстрее", slower="медленнее ▶"),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     zero, scale = 560, 3.0  # px per percent
     for p in (-60, -40, -20, 0, 20):
@@ -746,7 +746,7 @@ def apples_and_earth(lang):
                    caps=["Одно яблоко: Земля\nпочти не движется", "Куча: заметно\nдвижутся обе", "Куча тяжелее Земли:\nЗемля движется сильнее"],
                    note="А привычка всё ещё говорит: главная тут Земля."),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     masses = [0.02, 0.5, 3.0]  # heap mass in Earth masses
     for i, m in enumerate(masses):
@@ -1392,7 +1392,7 @@ def speeds_of_minds(lang):
                          ("Нервный импульс", 100, "≈ 100", ORANGE, 1), ("Свет в оптоволокне", 2e8, "≈ 200 млн", BLUE, 1)],
                    ratio1="≈ × 10 млн", ratio2="≈ × 2 млн"),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     x0, x1, lo, hi = 260, 650, 1, 1e10
     ys = [104, 136, 214, 246]
@@ -2339,7 +2339,7 @@ def built_and_sold(lang):
                         "Инвесторы потеряли деньги, сотрудники работу; система работает с тех пор.",
                    src="Цифры округлены. В 2017–2019 годах спутники заменили новым поколением."),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     x0, x1, y0, row = 216, 716, 96, 66
     colors = [BLUE, RED]
@@ -2449,7 +2449,7 @@ def two_and_thirty(lang):
                         "для того, кто научился держать его в печке.",
                    src="Цифры округлены: в нынешних учебниках для дыхания 30–32, в старых 36–38."),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     two_bars(f, t["rows"], 30, [MUTED, ORANGE])
     f.text(28, 252, t["note"], size=12.5, color=INK)
@@ -2477,7 +2477,7 @@ def whose_breath(lang):
                    src="Арифметика на коленке: около килограмма углекислого газа на человека в сутки. "
                        "Топливо и цемент: Global Carbon Budget 2024."),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     two_bars(f, t["rows"], 37, [AQUA, RED])
     f.text(28, 252, t["note"], size=12.5, color=INK)
@@ -2653,7 +2653,7 @@ def same_billion_heartbeats(lang):
                    src="Круглые цифры пульса и срока жизни; они дают порядок, не больше. "
                        "Люди и летучие мыши живут дольше, чем положено по весу."),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     x0, x1, vmax = 232, 560, 2.5
     y0, row = 92, 58
@@ -4005,7 +4005,7 @@ def price_of_being_fed(lang):
                    src="Округлённые цифры по взвешиваниям Д. Круски (1988 и позже). Измерения старые, а о выборе диких\n"
                        "животных для сравнения спорят. Новосибирские лисы за 60 лет ничего не потеряли."),
     }[lang]
-    f = Fig(760, 330, t["title"])
+    f = Fig(760, 342, t["title"])
     heading(f, t["title"], t["sub"])
     x0, x1 = 230, 560
     top, row_h = 108, 56
@@ -4224,7 +4224,7 @@ def matches_go_to_one(lang):
                    src="tools/yard_sale.py, зерно 49. Если играть дальше, в первой игре всё собирается у сотни игроков;\n"
                        "вторая останавливается: у сотни самых богатых около трети, у бедной половины около седьмой части."),
     }[lang]
-    f = Fig(760, 452, t["title"])
+    f = Fig(760, 462, t["title"])
     heading(f, t["title"], t["sub"])
     x0, x1, yb, yt = 78, 716, 348, 96
 
@@ -5477,6 +5477,186 @@ def price_of_everything_written(lang):
     f.line(x0, y0 - 2, x0, y0 + 3 * row - 10, color=INK2, width=1.5)
     f.text(28, 278, t["note"], size=12.5, color=INK, weight="600")
     f.text(28, 332, t["src"], size=11.5, color=MUTED)
+    return f
+
+
+# --- 58. The Blind Man's Stick -----------------------------------------------------------------
+
+@figure("poke-answer-link")
+def poke_answer_link(lang):
+    t = {
+        "en": dict(title="The loop in which a mind learns",
+                   sub="The author's list of 2015, put in the order in which it works. One link of the loop lies outside the head.",
+                   boxes=[("1. Poke", "the hands, a stick, a test signal"),
+                          ("2. The world answers", "outside the head"),
+                          ("3. Take the answer in", "the sensors"),
+                          ("4. Find the connection", "what came after what I did")],
+                   centre="wants choose what to poke;\nmemory keeps the images that paid",
+                   other="someone else's stick:\nthe answer comes written down",
+                   who="a reader, the carried kitten,\na machine that has read everything",
+                   moral="Watching gives “together”. Poking gives “because”.",
+                   src="A scheme of the argument, not data: the author's comments of 24–25 July 2015 under the SETI talk "
+                       "(sensors,\nhands, recognition, a correlator, the life cycle of images, wants)."),
+        "ru": dict(title="Петля, в которой учится разум",
+                   sub="Авторский список 2015 года, расставленный в том порядке, в каком он работает. Одно звено петли лежит вне головы.",
+                   boxes=[("1. Ткнуть", "руки, палка, тестовый сигнал"),
+                          ("2. Мир отвечает", "вне головы"),
+                          ("3. Принять ответ", "сенсорика"),
+                          ("4. Найти связь", "что пришло после того, что я сделал")],
+                   centre="хотелки выбирают, куда ткнуть;\nпамять хранит образы, которые окупились",
+                   other="чужая палка:\nответ приходит записанным",
+                   who="читатель, котёнок в корзине,\nмашина, прочитавшая всё",
+                   moral="Наблюдение даёт «вместе». Тычок даёт «потому что».",
+                   src="Схема рассуждения, а не данные: комментарии автора 24–25 июля 2015 года под докладом в SETI "
+                       "(сенсорика,\nмоторика, распознавание, коррелятор, жизненный цикл образов, хотелки)."),
+    }[lang]
+    f = Fig(760, 462, t["title"])
+    f.text(28, 40, t["title"], size=19, weight="600")
+    f.text(28, 64, t["sub"], size=12.5 if lang == "ru" else 13, color=INK2)
+    bw, bh = 236, 62
+    pos = [(48, 100), (476, 100), (476, 252), (48, 252)]
+    for i, ((label, sub), (x, y)) in enumerate(zip(t["boxes"], pos)):
+        stroke = GREEN if i == 1 else BLUE
+        f.box(x, y, bw, bh, label, stroke=stroke, size=14.5, weight="600", sub=sub, sub_color=INK2)
+    f.line(48 + bw + 6, 131, 476 - 8, 131, color=INK2, width=2, arrow=True)
+    f.line(476 + bw / 2, 100 + bh + 6, 476 + bw / 2, 252 - 8, color=INK2, width=2, arrow=True)
+    f.line(476 - 6, 283, 48 + bw + 8, 283, color=INK2, width=2, arrow=True)
+    f.line(48 + bw / 2, 252 - 6, 48 + bw / 2, 100 + bh + 8, color=INK2, width=2, arrow=True)
+    f.text(380, 198, t["centre"], size=12, color=MUTED, anchor="middle", italic=True)
+    f.line(686, 360, 686, 252 + bh + 8, color=ORANGE, width=2, dash="6 4", arrow=True)
+    f.text(672, 352, t["other"], size=12.5, color=ORANGE, anchor="end", weight="600")
+    f.text(476 - 14, 352, t["who"], size=12, color=INK2, anchor="end")
+    f.text(28, 408, t["moral"], size=14, color=INK, weight="600")
+    f.text(28, 430, t["src"], size=11, color=MUTED)
+    return f
+
+
+def _kitten(f, x, y, color, facing=1):
+    """A kitten in profile standing on the line `y` (the floor or the bottom of the basket)."""
+    f.ellipse(x, y - 17, 24, 11, fill=color, stroke=color)
+    f.circle(x + facing * 25, y - 26, 9, fill=color, stroke=color)
+    f.path(f"M{x + facing * 20},{y - 32} L{x + facing * 22},{y - 40} L{x + facing * 27},{y - 34}", color=color,
+           width=1.5, fill=color)
+    f.path(f"M{x - facing * 23},{y - 20} Q{x - facing * 38},{y - 30} {x - facing * 34},{y - 40}", color=color,
+           width=2.5)
+    for dx in (-15, -7, 9, 16):
+        f.line(x + dx, y - 10, x + dx, y, color=color, width=2.5)
+
+
+@figure("the-carousel")
+def the_carousel(lang):
+    t = {
+        "en": dict(title="Two kittens, the same light",
+                   sub="Held and Hein, 1963: ten pairs raised in the dark for 8–12 weeks, then three hours a day inside a striped drum.",
+                   walker="walks and turns the beam",
+                   rider="rides in the basket:\nthe same light, and\nmoves nothing itself",
+                   head=("afterwards", "walker", "rider"),
+                   rows=["puts its paws out\nwhen carried to an edge",
+                         "keeps off the deep side\nof a glass floor",
+                         "blinks at something\ncoming at its face"],
+                   yes="yes", no="no",
+                   after="after two days loose in a lit room\n(paws and glass floor; the blink\nwas not reported)",
+                   src="Held R., Hein A. J. Comp. Physiol. Psychol. 56, 872 (1963): tested after 9 to 63 hours in the drum, about 30 on average. "
+                       "A scheme, not to scale."),
+        "ru": dict(title="Два котёнка, один и тот же свет",
+                   sub="Хелд и Хейн, 1963: десять пар растили в темноте 8–12 недель, потом по три часа в день в полосатом барабане.",
+                   walker="идёт и вращает коромысло",
+                   rider="едет в корзине:\nтот же свет, а сам\nничего не двигает",
+                   head=("потом", "ходок", "седок"),
+                   rows=["выставляет лапы,\nкогда его подносят к краю",
+                         "обходит «глубокую»\nсторону стеклянного пола",
+                         "моргает, когда к морде\nбыстро что-то приближают"],
+                   yes="да", no="нет",
+                   after="после двух суток на воле\nв освещённой комнате (лапы и стекло;\nо моргании не сообщается)",
+                   src="Held R., Hein A. J. Comp. Physiol. Psychol. 56, 872 (1963): проверяли после 9–63 часов в барабане, в среднем около 30. "
+                       "Схема, без масштаба."),
+    }[lang]
+    f = Fig(760, 420, t["title"])
+    f.text(28, 40, t["title"], size=19, weight="600")
+    f.text(28, 64, t["sub"], size=12.5 if lang == "ru" else 13, color=INK2)
+    x0, x1, top, floor = 36, 380, 96, 292
+    for i in range(int((x1 - x0) / 16)):
+        if i % 2 == 0:
+            f.rect(x0 + i * 16, top, 8, floor - top, fill=MUTED, r=0, opacity=0.22)
+    f.line(x0 - 4, floor, x1 + 4, floor, color=INK2, width=2)
+    cx, beam = (x0 + x1) / 2, 128
+    f.line(cx, beam, cx, floor, color=INK2, width=4)
+    f.line(cx - 112, beam, cx + 112, beam, color=INK2, width=4)
+    f.circle(cx, beam, 6, fill=SURFACE, stroke=INK2, width=2)
+    lx, rx = cx - 112, cx + 112
+    f.line(lx, beam, lx, floor - 40, color=INK2, width=1.5)
+    _kitten(f, lx, floor, BLUE, facing=1)
+    f.line(rx, beam, rx, 206, color=INK2, width=1.5)
+    f.path(f"M{rx - 34},{196} L{rx - 30},{250} L{rx + 30},{250} L{rx + 34},{196}", color=ORANGE, width=2,
+           fill=SURFACE)
+    _kitten(f, rx, 236, ORANGE, facing=-1)
+    f.path(f"M{rx - 33},{212} L{rx + 33},{212}", color=ORANGE, width=2)
+    f.text(x0, floor + 22, t["walker"], size=12.5, color=BLUE, weight="600")
+    f.text(rx, floor + 22, t["rider"], size=12.5, color=ORANGE, anchor="middle", weight="600")
+    tx, c1, c2, ty, rh = 410, 640, 704, 112, 58
+    f.text(tx, ty, t["head"][0], size=12.5, color=MUTED, italic=True)
+    f.text(c1, ty, t["head"][1], size=12.5, color=BLUE, anchor="middle", weight="600")
+    f.text(c2, ty, t["head"][2], size=12.5, color=ORANGE, anchor="middle", weight="600")
+    f.line(tx, ty + 10, 736, ty + 10, color=GRID, width=1)
+    for i, label in enumerate(t["rows"]):
+        y = ty + 34 + i * rh
+        f.text(tx, y, label, size=13, color=INK)
+        f.text(c1, y + 8, t["yes"], size=13.5, color=GREEN, anchor="middle", weight="600")
+        f.text(c2, y + 8, t["no"], size=13.5, color=RED, anchor="middle", weight="600")
+        f.line(tx, y + 30, 736, y + 30, color=GRID, width=1)
+    y = ty + 34 + 3 * rh
+    f.text(tx, y, t["after"], size=13, color=INK2, italic=True)
+    f.text(c2, y + 8, t["yes"], size=13.5, color=GREEN, anchor="middle", weight="600")
+    f.text(28, 396, t["src"], size=11, color=MUTED)
+    return f
+
+
+SEEN_AND_FELT = (98, 58, 80)  # per cent right: touch to touch, touch to sight at once, touch to sight days later
+
+
+@figure("seen-and-felt")
+def seen_and_felt(lang):
+    t = {
+        "en": dict(title="Will a man born blind know the cube by eye?",
+                   sub="Molyneux's question of 1688, answered in 2011: children who had just had their sight restored by surgery.",
+                   rows=[("felt, then felt", "straight after the operation"),
+                         ("felt, then seen", "straight after the operation"),
+                         ("felt, then seen", "within a week (three of the five)")],
+                   chance="chance: 50%",
+                   axis="per cent right",
+                   src="Held R. et al. Nature Neuroscience 14, 551 (2011): five patients aged 8–17, tested within two days of surgery;\n"
+                       "a choice of two shapes. Approximate, as reported."),
+        "ru": dict(title="Узнает ли слепой от рождения куб глазами?",
+                   sub="Вопрос Молинё 1688 года и ответ 2011 года: дети, которым только что вернули зрение операцией.",
+                   rows=[("ощупал, потом ощупал", "сразу после операции"),
+                         ("ощупал, потом увидел", "сразу после операции"),
+                         ("ощупал, потом увидел", "через неделю (трое из пяти)")],
+                   chance="случайность: 50%",
+                   axis="процент верных",
+                   src="Held R. et al. Nature Neuroscience 14, 551 (2011): пятеро пациентов 8–17 лет, проверка в первые двое суток\n"
+                       "после операции; выбор из двух фигур. Приблизительно, по опубликованным данным."),
+    }[lang]
+    f = Fig(760, 342, t["title"])
+    f.text(28, 40, t["title"], size=19, weight="600")
+    f.text(28, 64, t["sub"], size=12.5 if lang == "ru" else 13, color=INK2)
+    x0, x1, y0, row = 262, 700, 96, 52
+    for v in (0, 25, 50, 75, 100):
+        x = x0 + v / 100 * (x1 - x0)
+        f.line(x, y0 - 4, x, y0 + 3 * row - 6, color=GRID, width=1)
+        f.text(x, y0 + 3 * row + 12, f"{v}%", size=11.5, color=MUTED, anchor="middle")
+    colors = (BLUE, ORANGE, AQUA)
+    for i, ((name, when), v) in enumerate(zip(t["rows"], SEEN_AND_FELT)):
+        y = y0 + i * row
+        f.text(x0 - 14, y + 20, name, size=13.5, color=INK, anchor="end", weight="600")
+        f.text(x0 - 14, y + 36, when, size=11, color=MUTED, anchor="end")
+        w = v / 100 * (x1 - x0)
+        f.rect(x0, y + 10, w, 24, fill=colors[i], r=2, opacity=0.9)
+        f.text(x0 + w - 8, y + 27, f"{v}%", size=12.5, color=SURFACE, anchor="end", weight="600")
+    xc = x0 + 0.5 * (x1 - x0)
+    f.line(xc, y0 - 10, xc, y0 + 3 * row - 2, color=RED, width=1.6, dash="5 4")
+    f.text(xc + 6, y0 - 12, t["chance"], size=11.5, color=RED)
+    f.text(x1, y0 + 3 * row + 30, t["axis"], size=11.5, color=MUTED, anchor="end")
+    f.text(28, 302, t["src"], size=11, color=MUTED)
     return f
 
 

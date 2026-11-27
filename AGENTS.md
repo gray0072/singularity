@@ -108,8 +108,8 @@ articles as closely as possible. In practice:
 
 ## 4. Continuing the series
 
-- The continuation starts at `16`. Articles 16–57 are written (each with a `part` and a `builds_on` list in
-  `en/` and `ru/`); the next free number is `58`. The arc of 16–32: I. Re-examining the foundations
+- The continuation starts at `16`. Articles 16–58 are written (each with a `part` and a `builds_on` list in
+  `en/` and `ru/`); the next free number is `59`. The arc of 16–32: I. Re-examining the foundations
   (16–20), II. Machines today (21–23), III. Economy and people (24–26), IV. The transition and after (27–30,
   ending with Andrey's dated forecasts for the autumns of 2031, 2036 and 2041), V. The new keeper (31: an essay in
   which the model that wrote the continuation speaks in its own voice; 32: a fantasy set in the autumn of 2041, in
@@ -121,7 +121,7 @@ articles as closely as possible. In practice:
   form is kept. It opens on the first warm evening after the winter of article 30: Oleg comes with a paper
   notebook, sets the topics himself and forbids the word "singularity" (whoever says it first goes for firewood).
   Every evening starts from a question off the topic, the mountain shows no earlier than the middle and is not
-  named first by Andrey, and at the end Oleg puts a tick "again" in the notebook. Written: 33–57.
+  named first by Andrey, and at the end Oleg puts a tick "again" in the notebook. Written: 33–58.
 - **The series is open.** Nobody says goodbye at the end: the evenings stop "until the needles move". The next
   evenings (planned for about 2028) check the dated marks of articles 27–30 honestly, one by one, as article 16
   checked the 2011 forecasts, and add new marks with dates and odds. They may be told by Andrey and Oleg, or by
@@ -421,6 +421,10 @@ articles as closely as possible. In practice:
 | читатель не делает миллион копий себя | a reader does not make a million copies of himself | Andrey's answer to Oleg's symmetry test ("I learned for nothing; why should it pay?"): in the reading there is no difference, the difference is after it; a human reader was the next carrier and the next mouth, this one "carries it all in once, and after that it is copied" (57) |
 | один раз (цена, а не дивиденд) | once (a price, not a dividend) | every book ever counted (129,864,880) at the rate of the fine comes to 390 billion dollars, about half of what four companies spend on data centres in 2026; "a dividend is paid for as long as the thing works. This is paid once"; Oleg's forty roubles for a template that still hangs on its nail (57) |
 | тот, кто придумал колесо, — это мы | the man who thought of the wheel is us | the conclusion of 57: "whoever uses keeps the gain, and whoever thought of it drops out of the count"; people found that natural while the user was they; "the arrangement has not changed. We are changing places in it" |
+| палка слепого (петля «ткнуть — ответ — связь») | the blind man's stick (the loop "poke, answer, connection") | the author's 2015 image ("пощупать реальность палкой слепца"): a mind learns by poking reality and finding what came back after what it did; one link of the loop is outside the head; "watching gives 'together', poking gives 'because'" (58) |
+| котёнок в корзине | the kitten in the basket | the carousel of 1963: the rider got the same light as its walking brother and did not learn to see until it walked; in 58, a machine that has read everything: "we walked, and it rode on the other end of the beam" |
+| чужая палка | someone else's stick | knowledge that comes written down, the poke done by somebody else; a retelling that may not know it is one (Helen Keller's story of the frost king at eleven); for now people are the machine's stick, "one more way of being needed" (58) |
+| супер-Эйнштейн (слепой и глухой) | super-Einstein (blind and deaf) | the author's 2015 thought experiment: blind, deaf and feeling nothing, however great his brain, he would not rise above a newborn; the ideal Turing machine is "a computer in absolute vacuum" (15, 58) |
 | двойник (ИИ-двойник) | (AI) double | a machine that carries the images of one person (texts, letters, voice) and speaks as him; in 32, the doubles of Andrey and Oleg |
 
 ## 7. Tooling notes for agents
