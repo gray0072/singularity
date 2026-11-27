@@ -5660,6 +5660,147 @@ def seen_and_felt(lang):
     return f
 
 
+# --- 59. A Memory of Tomorrow ------------------------------------------------------------------
+
+YEAR = 365.25 * 86400
+
+
+@figure("shake-the-box")
+def shake_the_box(lang):
+    """Matches shaken once a second: the mean wait until all lie heads one way is 2^(n-1) seconds."""
+    def wait(n, en):
+        s = 2 ** (n - 1)
+        if s < 3600:
+            return (f"{s / 60:.1f} minutes" if en else f"{s / 60:.1f} минуты".replace(".", ","))
+        if s < YEAR:
+            return (f"{s / 86400:.0f} days" if en else f"{s / 86400:.0f} дней")
+        y = s / YEAR
+        if y < 1000:
+            return (f"{y:.0f} years" if en else f"{y:.0f} лет")
+        if y < 1e9:
+            return (f"{y / 1000:,.1f} thousand years" if en else f"{y / 1000:.1f} тысячи лет".replace(".", ","))
+        return (f"{y / 1e9:.0f} billion years" if en else f"{y / 1e9:.0f} миллиардов лет")
+    en = lang == "en"
+    t = {
+        "en": dict(title="Shake the box until the heads line up",
+                   sub="Matches shaken once a second: how long on average until they all lie heads one way. Logarithmic scale.",
+                   rows=[(10, "10 matches"), (20, "20 matches"), (30, "30 matches"), (40, "40: Oleg's box"),
+                         (60, "60 matches")],
+                   ticks=[(60, "a minute"), (86400, "a day"), (YEAR, "a year"), (1e3 * YEAR, "a thousand\nyears"),
+                          (1e6 * YEAR, "a million\nyears"), (1e9 * YEAR, "a billion\nyears")],
+                   world="the world is\n13.8 billion years old",
+                   note="No law forbids the heads to line up again: every shake obeys the same laws both ways. Arithmetic does:\n"
+                        "two arrangements are in order, and 2ⁿ in all. A gram of a cup has about 3·10²² atoms, not forty.",
+                   src="Own arithmetic: the chance of order after a shake is 2 in 2ⁿ, so the wait is 2ⁿ⁻¹ shakes on average."),
+        "ru": dict(title="Тряси коробок, пока головки не лягут в одну сторону",
+                   sub="Спички трясут раз в секунду: сколько в среднем ждать, пока все лягут головками в одну сторону. Шкала логарифмическая.",
+                   rows=[(10, "10 спичек"), (20, "20 спичек"), (30, "30 спичек"), (40, "40: коробок Олега"),
+                         (60, "60 спичек")],
+                   ticks=[(60, "минута"), (86400, "сутки"), (YEAR, "год"), (1e3 * YEAR, "тысяча\nлет"),
+                          (1e6 * YEAR, "миллион\nлет"), (1e9 * YEAR, "миллиард\nлет")],
+                   world="миру\n13,8 миллиарда лет",
+                   note="Ни один закон не запрещает головкам снова лечь ровно: каждая встряска подчиняется одним и тем же законам\n"
+                        "в обе стороны. Запрещает арифметика: порядок — это два расклада из 2ⁿ. В грамме чашки около 3·10²² атомов, а не сорок.",
+                   src="Своя арифметика: после встряски порядок выпадает с вероятностью 2 из 2ⁿ, значит, ждать в среднем 2ⁿ⁻¹ встрясок."),
+    }[lang]
+    f = Fig(760, 420, t["title"])
+    f.text(28, 40, t["title"], size=19, weight="600")
+    f.text(28, 64, t["sub"], size=12.5 if lang == "ru" else 13, color=INK2)
+    x0, x1, lo, hi, y0, row = 196, 716, 10, 1e18, 96, 40
+    for v, label in t["ticks"]:
+        x = log_x(v, lo, hi, x0, x1)
+        f.line(x, y0 - 6, x, y0 + 5 * row - 4, color=GRID, width=1)
+        f.text(x, y0 + 5 * row + 12, label, size=11, color=MUTED, anchor="middle")
+    for i, (n, name) in enumerate(t["rows"]):
+        y = y0 + i * row
+        s = 2 ** (n - 1)
+        color = ORANGE if n == 40 else BLUE
+        f.text(x0 - 12, y + 20, name, size=13, color=INK, anchor="end", weight="600" if n == 40 else "normal")
+        w = log_x(s, lo, hi, x0, x1) - x0
+        f.rect(x0, y + 6, w, 22, fill=color, r=2, opacity=0.9)
+        label = wait(n, en)
+        if w > 330:
+            f.text(x0 + w - 8, y + 22, label, size=12.5, color=SURFACE, anchor="end", weight="600")
+        else:
+            f.text(x0 + w + 8, y + 22, label, size=12.5, color=INK2)
+    xw = log_x(13.8e9 * YEAR, lo, hi, x0, x1)
+    f.line(xw, y0 - 12, xw, y0 + 5 * row - 2, color=RED, width=1.6, dash="5 4")
+    f.text(xw - 6, y0 + row + 10, t["world"], size=11.5, color=RED, anchor="end")
+    f.text(28, 338, t["note"], size=12.5 if en else 12, color=INK, weight="600")
+    f.text(28, 396, t["src"], size=11, color=MUTED)
+    return f
+
+
+@figure("traces-and-forecast")
+def traces_and_forecast(lang):
+    t = {
+        "en": dict(title="Why there is no trace of tomorrow",
+                   sub="A scheme of the argument, not data. The laws run both ways; the stock of order runs one way.",
+                   order=("more order", "less order"),
+                   when=("yesterday", "now", "tomorrow"),
+                   past="yesterday's\nsupper",
+                   traces=["the pan in the sink", "the bin", "a full stomach", "a memory in the head"],
+                   gathered="gathered: one event,\nmany traces",
+                   future="tomorrow's\nsupper",
+                   spread="spread: written nowhere\nand everywhere",
+                   fridge="cutlets in the fridge\n(a trace of yesterday's shop)",
+                   forecast="a forecast:\ntraces of yesterday + a law",
+                   paid="every trace is paid for with order spent: the clay was smooth, the page was clean",
+                   start="the beginning:\nthe most order",
+                   moral="The past is the side from which traces remain. A forecast is memory turned the other way.",
+                   src="After the author's comments of December 2011 (under article 14) and April 2013 (the forum): "
+                       "we are drawn in the frames\nas perceiving the earlier frames and not the later ones, and "
+                       "the second law is what makes the links between causes and effects."),
+        "ru": dict(title="Почему у завтра нет следов",
+                   sub="Схема рассуждения, а не данные. Законы работают в обе стороны, запас порядка — в одну.",
+                   order=("больше порядка", "меньше порядка"),
+                   when=("вчера", "сейчас", "завтра"),
+                   past="вчерашний\nужин",
+                   traces=["сковорода в раковине", "мусорное ведро", "сытый желудок", "память в голове"],
+                   gathered="собрано: одно событие,\nмного следов",
+                   future="завтрашний\nужин",
+                   spread="размазано: не записано\nнигде и записано везде",
+                   fridge="котлеты в холодильнике\n(след вчерашнего магазина)",
+                   forecast="прогноз:\nследы вчерашнего + закон",
+                   paid="каждый след оплачен истраченным порядком: глина была гладкой, страница — чистой",
+                   start="начало:\nбольше всего порядка",
+                   moral="Прошлое — это та сторона, от которой остаются следы. Прогноз — это память, повёрнутая в другую сторону.",
+                   src="По комментариям автора декабря 2011 года (под статьёй 14) и апреля 2013 года (форум): мы «изображены» "
+                       "в кадрах\nвоспринимающими предыдущие кадры и не воспринимающими последующие, а второе начало порождает связи причин и следствий."),
+    }[lang]
+    f = Fig(760, 492, t["title"])
+    f.text(28, 40, t["title"], size=19, weight="600")
+    f.text(28, 64, t["sub"], size=12.5 if lang == "ru" else 13, color=INK2)
+    # the slope of order along the time axis
+    ax, ay, bx = 40, 112, 720
+    f.path(f"M{ax},{ay - 16} L{bx},{ay - 2} L{bx},{ay + 2} L{ax},{ay + 2} Z", color=MUTED, width=1,
+           fill=MUTED, opacity=0.18)
+    f.text(ax, ay - 22, "◀ " + t["order"][0], size=12, color=INK2, weight="600")
+    f.text(bx, ay - 10, t["order"][1] + " ▶", size=12, color=INK2, anchor="end")
+    f.text(ax, ay + 20, t["start"], size=11.5, color=MUTED, italic=True)
+    xs = (190, 420, 640)
+    for x, w in zip(xs, t["when"]):
+        f.text(x, ay + 26, w, size=13, color=INK, anchor="middle", weight="600")
+    # yesterday: one event, many traces now
+    f.box(130, 196, 120, 54, t["past"], stroke=BLUE, size=13.5, weight="600")
+    ty = [162, 206, 250, 294]
+    for y, label in zip(ty, t["traces"]):
+        f.line(252, 223, 340, y + 4, color=BLUE, width=1.6, arrow=True)
+        f.box(344, y - 12, 150, 32, label, stroke=BLUE, size=12)
+    f.text(130, 276, t["gathered"], size=11.5, color=BLUE, italic=True)
+    # tomorrow: no traces; a forecast from the traces of yesterday
+    f.rect(580, 196, 120, 54, fill=SURFACE, stroke=ORANGE, dash="5 4", r=8)
+    f.text(640, 219, t["future"], size=13.5, color=INK, anchor="middle", weight="600")
+    f.text(640, 170, t["spread"], size=11.5, color=ORANGE, anchor="middle", italic=True)
+    f.box(332, 326, 174, 40, t["fridge"], stroke=INK2, size=11.5)
+    f.path("M508,346 C584,346 640,318 640,258", color=ORANGE, width=2, dash="6 4", arrow=True)
+    f.text(512, 380, t["forecast"], size=12, color=ORANGE, weight="600")
+    f.text(28, 418, t["paid"], size=12, color=INK2, italic=True)
+    f.text(28, 440, t["moral"], size=13.5 if lang == "en" else 12.5, color=INK, weight="600")
+    f.text(28, 460, t["src"], size=10.5, color=MUTED)
+    return f
+
+
 def main(names):
     unknown =[n for n in names if n not in FIGURES]
     if unknown:

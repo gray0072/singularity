@@ -108,8 +108,8 @@ articles as closely as possible. In practice:
 
 ## 4. Continuing the series
 
-- The continuation starts at `16`. Articles 16–58 are written (each with a `part` and a `builds_on` list in
-  `en/` and `ru/`); the next free number is `59`. The arc of 16–32: I. Re-examining the foundations
+- The continuation starts at `16`. Articles 16–59 are written (each with a `part` and a `builds_on` list in
+  `en/` and `ru/`); the next free number is `60`. The arc of 16–32: I. Re-examining the foundations
   (16–20), II. Machines today (21–23), III. Economy and people (24–26), IV. The transition and after (27–30,
   ending with Andrey's dated forecasts for the autumns of 2031, 2036 and 2041), V. The new keeper (31: an essay in
   which the model that wrote the continuation speaks in its own voice; 32: a fantasy set in the autumn of 2041, in
@@ -121,7 +121,7 @@ articles as closely as possible. In practice:
   form is kept. It opens on the first warm evening after the winter of article 30: Oleg comes with a paper
   notebook, sets the topics himself and forbids the word "singularity" (whoever says it first goes for firewood).
   Every evening starts from a question off the topic, the mountain shows no earlier than the middle and is not
-  named first by Andrey, and at the end Oleg puts a tick "again" in the notebook. Written: 33–58.
+  named first by Andrey, and at the end Oleg puts a tick "again" in the notebook. Written: 33–59.
 - **The series is open.** Nobody says goodbye at the end: the evenings stop "until the needles move". The next
   evenings (planned for about 2028) check the dated marks of articles 27–30 honestly, one by one, as article 16
   checked the 2011 forecasts, and add new marks with dates and odds. They may be told by Andrey and Oleg, or by
@@ -425,6 +425,14 @@ articles as closely as possible. In practice:
 | котёнок в корзине | the kitten in the basket | the carousel of 1963: the rider got the same light as its walking brother and did not learn to see until it walked; in 58, a machine that has read everything: "we walked, and it rode on the other end of the beam" |
 | чужая палка | someone else's stick | knowledge that comes written down, the poke done by somebody else; a retelling that may not know it is one (Helen Keller's story of the frost king at eleven); for now people are the machine's stick, "one more way of being needed" (58) |
 | супер-Эйнштейн (слепой и глухой) | super-Einstein (blind and deaf) | the author's 2015 thought experiment: blind, deaf and feeling nothing, however great his brain, he would not rise above a newborn; the ideal Turing machine is "a computer in absolute vacuum" (15, 58) |
+| склон (порядка) | the slope (of order) | the world as a slope from more order to less: the laws of collisions run both ways, the stock of order one way; we are drawn on it "as things that keep their traces looking up the slope", and took our way of looking for a property of the world ("yesterday is solid and tomorrow is fog") (59) |
+| не запрещено, а в меньшинстве | not forbidden but outnumbered | the second law as a count, not a ban: forty shaken matches line up again about once in 17,000 years at a shake a second, sixty in longer than the world has existed; "the laws do not tell yesterday from tomorrow. The count does" (59) |
+| прошлое — сторона, откуда остаются следы | the past is the side from which traces remain | a trace is a piece of order paid for by spending order (the stick holes in clay smoothed by the rain); so traces lie on the side the order came from, and that side is called the past, not because something "happened" there (59) |
+| вчерашнее собрано, завтрашнее размазано | yesterday gathered, tomorrow spread | one past event leaves many traces, each telling it (the pan, the bin, the stomach, the wife); tomorrow is "not hidden", it is spread thin over the whole of today, and to read it one would have to read everything (59) |
+| причина — узкий конец воронки | a cause is the narrow end of a funnel | the more ordered end of a link (the match against the smoke); not the master of its effect; the author's 2013 lines: "causes determine effects no more than effects determine causes", and the second law is what makes the links (59) |
+| память о завтрашнем дне | memory of tomorrow | a forecast, made of traces of yesterday and a rule: "the only recollection of tomorrow that nature permits"; a goal is one, lying in a head today and pushing from today; mind (03) is "memory turned the other way": who loses yesterday loses tomorrow with it (59) |
+| гипотеза прошлого | past hypothesis | the hypothesis added to the laws of physics that the universe was more ordered in the past (a lecture of 1964; the name is the philosophers'); the riddle of the arrow "moved to the beginning, and there it lies for everyone"; for Andrey, "why" stops working at the edge of the world (59) |
+| кадры, застывшие в вечности | frames frozen in eternity | the author's 2011 image of global determinism: we are drawn in the frames "as perceiving the earlier frames and not the later ones", and can guess the later ones by the mathematical links between frames (14, 59) |
 | двойник (ИИ-двойник) | (AI) double | a machine that carries the images of one person (texts, letters, voice) and speaks as him; in 32, the doubles of Andrey and Oleg |
 
 ## 7. Tooling notes for agents

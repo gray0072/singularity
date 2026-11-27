@@ -560,7 +560,7 @@ ones of 32.
 - Oleg brings a thick paper notebook of questions and sets the topics himself ("tasks come from outside; this
   spring the outside is me", an echo of 22). The word "singularity" is forbidden: whoever says it first goes for
   firewood. The machines must not appear before the middle of an evening, and Andrey is not the first to name them.
-  When the talk comes out "there" again, Oleg writes a tick "again" on the last page of the notebook (count so far: 26).
+  When the talk comes out "there" again, Oleg writes a tick "again" on the last page of the notebook (count so far: 27).
 - The firewood bet: in 33 Oleg said the word and went; in 34 he stopped at half a word ("half a word doesn't
   count; the tick does"), nobody went; in 35 nobody said it; in 36 Oleg set a trap ("What was your blog called?") and
   Andrey stopped at "Technological..." ("A rake. I can see the handle"), nobody went; in 37, 38 and 39 nobody said it; in 40
@@ -570,7 +570,7 @@ ones of 32.
   (in 46 Oleg remarks that the firewood is running low because "nobody has said the word for six evenings", and
   has bought a trailer of birch from a neighbour); in 47 nobody said it, and the bet is now "backed by nothing"
   (the firewood is bought): "It never was backed by firewood. It holds because two people remember it."
-  In 48, 49, 50, 51, 52, 53, 54, 55, 56, 57 and 58 nobody said it. In 49 Oleg wins the whole box of matches in the game ("Bring it tomorrow. I have
+  In 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 and 59 nobody said it. In 49 Oleg wins the whole box of matches in the game ("Bring it tomorrow. I have
   nothing left to light the fire with"). In 50 he brings the box back, forty matches ("Between our own no book is kept"). From 48 Oleg has a dog, Gaika (the stray with one ear down that came behind the trailer
   of birch in 47); she lies where the light of the fire ends.
   From 53 Oleg also keeps ticks of his own, for the evenings when he and not Andrey turns out right: the first is
@@ -4802,3 +4802,186 @@ line, the machine proofs are 60's); the robots and laboratories as hands of the 
 → 61 and 64; whether pure mathematics needs a stick stays in pencil; the dissertation that was not let through and the
 underground ("another evening") are not owed to any stub; the mark of 30 on general-purpose robots is to be checked
 with the list (67).
+
+## 59. A Memory of Tomorrow
+
+**Established**
+- The answer to the teaser of 58 ("Why do I remember yesterday's supper and not tomorrow's?"; 17's printed page) and to
+  the line Oleg wrote into the notebook in 56 ("A trace is always of what has been. Why is there never a trace of
+  tomorrow?"). Oleg comes at dusk **with no stick and no torch** and finds all the roots ("Memory. — The roots helped.
+  They stayed where they were yesterday"). He brings **the pieces of his wife's cup** (white, a blue rim, half a
+  cornflower; thirty years in the house; "It broke by itself, as my granddaughter says", the lock with 50) wrapped in a
+  newspaper, to glue: "I'm a turner; I'll glue it so you won't find the seam. — You will find it." The twentieth entry
+  in the notebook of dreams: tomorrow's newspaper with the print smeared "like a page left out in the rain"; nobody
+  rang. The court: "Waiting."
+- **The way in: the two suppers.** Yesterday's: buckwheat and a cutlet; tomorrow's: "Buckwheat and a cutlet. There are
+  eleven left in the fridge." "I guess it. Yesterday's I remember." Yesterday's is in two places at least (the head and
+  the pan left in the sink); **the cutlets are "a trace of yesterday's shop. From them I guess tomorrow."**
+- **The laws run both ways.** The pine cone tossed over the fire ("The same parabola"); the billiard balls; the
+  author's forum line of 22 April 2013 (the formula of a parabola does not "calculate ahead", it simply is, "whatever
+  the time in it"); the NASA catalogue of solar eclipses for five thousand years (−1999 to +3000), computed both ways:
+  "For the Moon there is no difference between a memory and a forecast." **The fire run backwards** (the smoke comes
+  down into the coals, the ash grows into a branch that jumps into Andrey's hand): "Not one [law is broken]... The laws
+  of each collision do not know which way the film runs"; "argued about a hundred and fifty years ago, and nothing found
+  since makes any difference to a fire" (Loschmidt and the weak interactions not named).
+- **Not forbidden but outnumbered: Oleg's box of forty matches** (49, 50). Laid heads one way and shaken: about a
+  million million arrangements, two of them in order; at a shake a second the mean wait is about seventeen thousand
+  years ("People were painting horses on the walls of caves about that long ago"), with sixty matches longer than the
+  world has existed. A gram of the cup: some thirty thousand billion billion atoms. "The Austrian" (Boltzmann, unnamed)
+  and the formula on his grave ("A formula on a gravestone. Physicists. — Each is proud of something"). **"The laws do
+  not tell yesterday from tomorrow. The count does."**
+- **Even the Moon rubs**: the tides slow the Earth by about two thousandths of a second a day per century, hours over
+  two and a half thousand years; an old eclipse worked out by the clean formulas puts the shadow "in the wrong country";
+  it is put right "with clay", the Babylonian tablets and the Chinese and Arab chronicles. **"Where there is friction,
+  the film stops running both ways, and at once traces are needed."**
+- **The trace**: Oleg's stick holes by the gate from 58; a row of holes a stride apart is "one way among a million
+  million ways of being clay" (Oleg finds it himself through the matches); paid for with a push (the clay warmed a
+  little); readable only because the clay was smooth before (the rain on Tuesday, the Sun...). "Every trace stands on
+  an order that was there before it: smooth clay, a clean page, an empty plate"; the least price of wiping a bit of 29
+  ("never nothing"). **"[Traces] lie on one side. On the side the order was coming from. We call it the past."** Said
+  the long way (50), without "happened". The head "is clay. Better clay": the images of 19, the twenty watts of 35;
+  "the memory of the supper was made after the supper, and not before." Hawking (unnamed, "a famous English physicist",
+  1988): the psychological arrow is set by the thermodynamic one, a computer remembers in the direction in which
+  disorder grows.
+- **Yesterday gathered, tomorrow spread** (Lewis's asymmetry of overdetermination, unnamed): the pan, the bin, the
+  stomach, the wife ("she has told me twice to wash the pan"); tomorrow "nowhere. Or everywhere"; **"Tomorrow is not
+  hidden. It is spread thin over the whole of today, and to read it you would have to read everything."**
+- **The anthropocentrism exposed: "the past is done, the future is open"** ("Which part of you says the past is done?
+  — The part that remembers"). "The difference you feel is real, and it is not in the world. It is in your stock of
+  traces." The author's comment of 22 December 2011 under 14 is retold close to the original (the frames of a scenario
+  frozen in eternity; drawn as perceiving the earlier frames and not the later; guesses about the future frames by the
+  mathematical links; past, present and future "simply are"). **The slope**: "There is no river in the formulas.
+  There is a slope from more order to less, and we are drawn on it as things that keep their traces looking up the
+  slope"; "yesterday is solid and tomorrow is fog". "In a pocket edition" (39): "It comes up in the very word
+  'already'."
+- **The cause as the narrow end.** Oleg: "My stick made the holes." The detective who works out the boot from the
+  footprint; the foreman who could tell from the swarf who had been at the machine. The author's forum posts of
+  24 April 2013, both quoted as his: reading a physicist's book aloud (Deutsch, unnamed; he belongs to 60) who says
+  causes come before effects because of the second law, "as if reading my thoughts", but "it is the second law that
+  makes these links"; and "causes determine effects no more than effects determine causes". The struck match: a little
+  exact order at one end, "a large mess, smeared over half the forest" at the other; the mousetrap of 35. **"A cause is
+  not the master of its effect... It is the narrow end of a funnel... and the narrow end, as it happens, is always on
+  the side we remember."**
+- **The goal as a forecast**: the cutlets bought "because of tomorrow's supper"; the author's comment of 15 October
+  2012 under 14 (the asteroid looks like causes pushing effects, the aeroplane built from drawings like the effect
+  pulling its causes; for him both "simply exist"). "The goal does not pull from tomorrow. The goal is a forecast lying
+  in a head today, and it pushes from today, like any cause." **"A memory of tomorrow, made today. The only one nature
+  permits."**
+- **Mind as memory turned the other way** (the lock with 03: the flower that closes before rain; the first parameter
+  of a mind, the number of known links, "Its memory"); Oleg says it himself ("A mind is a memory... Turned the other
+  way"). Clean rule (the Moon): the forecast as good as the record; friction (the supper): a guess; "Nature does not post
+  anything back." **Evidence**: London, 2007 (Hassabis and others, unnamed): five patients with the hippocampus damaged on
+  both sides asked to imagine the white sandy beach in a beautiful tropical bay; "all but one" told fragments. Toronto
+  (Tulving's N.N., later K.C., unnamed): no single day of his own life recalled; "What will you be doing tomorrow?"
+  after a long pause, "I don't know"; his state of mind: "Blank, I guess." **"Lost yesterday... and lost tomorrow with
+  it."** Remembering is building, not reading a tape: the frost king of 58.
+- **The prophetic dream of 39 in one exchange**: a forecast from the round date, made at night "in the stocktaking"
+  (33); "A trace of tomorrow would have had to be written by tomorrow, up the slope. That I would forbid outright; the
+  rest... I only divided by sixty." Oleg's notebook of dreams is "a notebook of forecasts... Made at night and checked
+  in the morning."
+- **The machines are named by Oleg, after the middle**: the phone says rain from three, and "the boy told me it isn't
+  the weather service any more." ECMWF's machine forecast operational since 2025, beside the old one; forecasts better
+  by about a day a decade (Bauer, Thorpe & Brunet); Lorenz's butterfly of 17 ("beyond two weeks or so nobody promises
+  anything"); GraphCast (unnamed, "one of the companies", 2023): thirty-nine years of ERA5, ten days in under a minute,
+  better on nine measures in ten. "So it remembers tomorrow better than the weatherman. — By the definition of the third
+  evening, in that one domain it has more mind." **"Thirty-nine years of yesterdays. — And not one tomorrow."** The lock
+  with 58: "here the stick is iron... it rides on our instruments, which is closer to walking." The mountain, said by
+  Oleg: **"whoever remembers more yesterdays, and has the better rule, sees further into tomorrow. And those ones
+  remember more than any head. And they don't sleep it off." — "Further. Not to the end: the butterfly is the same for
+  everybody."** "It rolled down by itself. — Down the slope."
+- **Oleg's strongest objection (the plan's): "You've moved it to the beginning of the world."** "I have moved it. And
+  there it lies for everybody." Feynman (unnamed, "an American physicist, lecturing to the public", 1964): the
+  hypothesis that the universe was more ordered in the past has to be added to the laws; "philosophers later named it
+  the past hypothesis". Penrose (15): one chance in 10^(10^123) and the Creator's pin ("A joke of a picture"; his own
+  cyclic idea "most physicists do not accept"). Boltzmann's way out (the fluctuation, Schuetz's idea, unnamed) and why it
+  fails: "only you splashed out, just now, complete with a memory of yesterday's supper" (the Boltzmann brain, unnamed);
+  Feynman's answer: a new piece of the sky is in order too. "So my supper was real. — The pan in the sink says so."
+  **Andrey's axiom of 17, marked again**: the world simply is; "why was there order at the beginning" asks for a cause
+  of the beginning, and a cause is the narrow end of a link inside the world; the author's 2011 line (to ask why time
+  itself exists is to put the question wrongly; outside time the law of causes does not work). "That's not an answer.
+  — It isn't." **No tick of Oleg's own** ("I gave it to you myself. It is everybody's riddle... give the tick to the
+  whole of physics. — Physics doesn't keep a notebook").
+- **Hegel's law of 08** ("the factor of the existence of time as such") is raised by Oleg and **not deciphered**: "If I
+  explain it now, fifteen years on, I shall be making a memory of yesterday today... That is exactly how a frost king
+  is made. Let it lie as it was written. — An honest entry. — An entry in the expense column."
+- **The marks of 30** in one exchange (the lock with 66): "Forecasts written down before the outcome, so that they can
+  be checked. A memory of tomorrow that turns out wrong is called a mistake... In 2031 we'll see which they were."
+- Nobody says the forbidden word; twenty-seventh tick "again": "Came with a broken cup, to find out why I don't
+  remember tomorrow. Came out at this: a mind is a memory turned the other way, and whoever has more yesterdays sees
+  further. And those ones have more."
+- Strengths stated: solid (the laws of collisions both ways and the count one way; the matches and the gravestone; the
+  tides and the clay of Babylon; a record costs heat; the five patients and the man whose tomorrow was blank; a day a
+  decade, and the machine taught on thirty-nine years); physics and the author together (traces lie on the side of
+  order, "the usual reading, and the details are argued about"); the author's (the cause as the narrow end, 2013; the
+  frames frozen in eternity, 2011); open for everybody (why the beginning was in order), an axiom marked. No new marks.
+  The close: "— Gloomy. I used to peek at the last page" (17) "— Now you know why it is glued. — Everything is glued
+  today."
+
+**Images and devices used**: Oleg with no stick and no torch, "Memory"; the twentieth entry in the notebook of dreams
+(tomorrow's newspaper smeared like a page left in the rain); the cup with the blue rim and half a cornflower, "It broke
+by itself"; the turner's seam; the two suppers, buckwheat and a cutlet, eleven cutlets in the fridge, the pan left in
+the sink on purpose; the pine cone over the fire; the billiard balls; the parabola that simply is; the catalogue of
+eclipses; the fire run backwards; the box of forty matches, heads at both ends "like logs in a badly stacked
+woodpile"; "It is not forbidden. It is outnumbered"; the horses on the cave walls; the formula on the gravestone, "Each
+is proud of something"; the tides and the clay of Babylon; the stick holes and the rain on Tuesday; smooth clay, a
+clean page, an empty plate; "Is clay. Better clay"; the cup in reverse; the computer that remembers the way disorder
+grows; yesterday gathered, tomorrow spread; "the price of buckwheat"; the river, the bank and the bow of the boat; the
+slope; "yesterday is solid and tomorrow is fog"; the word "already"; the detective and the size-forty-three boot; the
+foreman and the swarf; the struck match; the narrow end of a funnel; the cutlets pulled into the fridge; the aeroplane
+and its drawings; the flower that closes before rain; "Nature does not post anything back"; the white sandy beach; "Blank,
+I guess"; the frost king; the stocktaking at night; "divided by sixty"; the phone face down, rain from three; a day a
+decade; the butterfly; thirty-nine years of yesterdays; the iron stick; "It rolled down by itself. — Down the slope";
+the world wound up like a new clock; the Creator's pin; the lucky splash and the supper that never was; the new piece
+of the sky; "Physics doesn't keep a notebook"; Hegel left as written; "An entry in the expense column"; the marks in
+ink; the last page glued; the teaser (the rain to be checked "with my own window"; "One of those has proved a theorem
+that people couldn't prove for years. And nobody has checked it but another one of those. How do I check that with a
+window?"; "There will be a seam. It is a trace").
+
+**Facts used**. Checked on the day of writing by one research pass (the wording of each source is in the session's
+report, not in the repository). **Read in the source**: Penrose, *The Emperor's New Mind* (1989), ch. 7 and the
+caption of Fig. 7.19 (the Creator's "pin", "about 1/10^10^123 of the entire volume"; the 10^123 is the entropy of a
+final crunch, which the text does not go into); Feynman, *The Character of Physical Law* (Messenger Lectures, Cornell,
+November 1964), lecture 5, pp. 114–115 (a fluctuation predicts that a place not looked at before "would be disordered
+and a mess"; "necessary to add to the physical laws the hypothesis that in the past the universe was more ordered");
+Boltzmann, *Nature* 51, 413 (1895: the idea of his assistant Dr Schuetz); Hassabis, Kumaran, Vann & Maguire, *PNAS* 104,
+1726 (2007: five patients with bilateral hippocampal damage and ten controls; the beach cue quoted; one patient, P01,
+unimpaired, hence "all but one"); Herodotus 1.74 (read and not used: Thales foretold only the year); Stephenson,
+Morrison & Hohenkerk, *Proc. R. Soc. A* 472, 20160404 (2016: +1.78 ms a century observed, +2.3 tidal; eclipse records
+of Babylon, China and Greece, medieval ones mainly Arab and Chinese); NASA's eclipse pages (the Five Millennium Canon,
+−1999 to +3000; ΔT about 5 hours in 585 BC, a longitude shift of about 72° at −500: "the wrong country" is own
+reading); Bauer, Thorpe & Brunet, *Nature* 525, 47 (2015: "about one day per decade: today's 6-day forecast is as
+accurate as the 5-day forecast ten years ago"); Lam et al., *Science* 382, 1416 (2023: 90% of 1,380 targets; ERA5
+1979–2017; a ten-day forecast in under 60 seconds on one TPU); ECMWF, AIFS operational on 25 February 2025; Hawking,
+*A Brief History of Time* (1988), ch. 9 (the computer remembers "in the direction ... in which disorder increases"; his
+earlier reversal mistake read and not used). **Through secondary sources**: Albert (2000) as the one who named the past
+hypothesis (SEP, "Thermodynamic Asymmetry in Time"; the text says only "philosophers later named it"); Boltzmann's
+gravestone (the Vienna history wiki for the grave; photographs for "S = k log W", a form that is Planck's); Tulving,
+*Canadian Psychology* 26, 1 (1985), the patient N.N., later K.C. (the exchange "I don't know" and "Blank, I guess"
+through Klein 2014 and Sklar et al. 2021; the "room with nothing there" line could not be verified and is not used;
+the lake line is verified through Shen et al. 2022 and not used); Landauer (1961), the citation only (29 has the
+principle); Lewis (1979), the asymmetry of overdetermination (SEP). **Own arithmetic**: 2⁴⁰ ≈ 1.1·10¹² and the mean
+wait of 2ⁿ⁻¹ shakes (17,400 years for forty, about 18 billion years for sixty; the cave paintings of about that age are
+Lascaux's, unnamed and approximate); about 3·10²² atoms in a gram of porcelain. The author's sources: his comment of 22
+December 2011 under 14 (the frames "застывшего в вечности сценария", "воспринимающими предыдущие кадры... и не
+воспринимающими последующие", "просто ЕСТЬ", and the wrong question "с какого хрена существует само время"; "За
+пределами времени законы причинно-следственных отношений не работают"); his comment of 15 October 2012 under 14 (the
+asteroid and the aeroplane built from drawings); the forum posts of 22 April 2013 (the parabola "просто ЕСТЬ") and 24
+April 2013 ("Причины определяют следствия не больше, чем следствия определяют причины"; "ВНТ становится тем самым
+фактором, который *порождает* подобные взаимосвязи", answering Deutsch's book); article 08 (Hegel's law as "фактором
+существования времени как такового"). Invented for the frame (Oleg's side): the dream, the cup and the granddaughter's
+phrase, the suppers and the eleven cutlets, the rain on Tuesday, the foreman and the swarf, the boy's news. Not used:
+Thales and the battle of 585 BC; Hawking's reversal; the weak interactions; Prigogine; the names of Boltzmann, Feynman,
+Albert, Hassabis, Tulving, Lewis, Hawking, Deutsch and of all companies.
+
+**Figures**: `shake-the-box` (arithmetic on the knee: the mean wait for 10, 20, 30, 40 and 60 matches against the age
+of the world), `traces-and-forecast` (a scheme: the slope of order; yesterday's supper with its many traces, gathered;
+tomorrow's with none, spread; the forecast from the cutlets and a law). The vase of 17 is referred to only in words
+("the evening about determinism"), not redrawn.
+
+**Left for later**: the machine that proved a theorem checked only by another machine, and "who understood it" → 60
+(the teaser; Deutsch's "universal explainer" is 60's and is not named here); the weather mark is not made (the forecast
+is checked "with my own window"); why the beginning was in order stays open for everybody, with Andrey's axiom marked;
+Hegel's law as the factor of time is left "as it was written" and is not owed to any stub; the glued cup and its seam
+are a prop free for a later opening; whether the heir "sees further" is a reading, not a mark; the least action and
+the river that reaches its goal → 62 (not touched); the map with the map-maker on it → 63 (not touched); the outcome of
+Oleg's court is still free.

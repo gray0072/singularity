@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" role="img">
+<title>Shake the box until the heads line up</title>
+
+<rect x="0.5" y="0.5" width="759" height="419" rx="12" fill="#fcfcfb" stroke="#e4e3df"/>
+<text x="28.0" y="40.0" font-size="19" fill="#0b0b0b" font-weight="600">Shake the box until the heads line up</text>
+<text x="28.0" y="64.0" font-size="13" fill="#52514e">Matches shaken once a second: how long on average until they all lie heads one way. Logarithmic scale.</text>
+<line x1="219.8" y1="90.0" x2="219.8" y2="292.0" stroke="#e9e8e4" stroke-width="1" stroke-linecap="round"/>
+<text x="219.8" y="308.0" font-size="11" fill="#8a8985" text-anchor="middle">a minute</text>
+<line x1="316.4" y1="90.0" x2="316.4" y2="292.0" stroke="#e9e8e4" stroke-width="1" stroke-linecap="round"/>
+<text x="316.4" y="308.0" font-size="11" fill="#8a8985" text-anchor="middle">a day</text>
+<line x1="394.8" y1="90.0" x2="394.8" y2="292.0" stroke="#e9e8e4" stroke-width="1" stroke-linecap="round"/>
+<text x="394.8" y="308.0" font-size="11" fill="#8a8985" text-anchor="middle">a year</text>
+<line x1="486.6" y1="90.0" x2="486.6" y2="292.0" stroke="#e9e8e4" stroke-width="1" stroke-linecap="round"/>
+<text x="486.6" y="308.0" font-size="11" fill="#8a8985" text-anchor="middle"><tspan x="486.6" dy="0.0">a thousand</tspan><tspan x="486.6" dy="13.8">years</tspan></text>
+<line x1="578.3" y1="90.0" x2="578.3" y2="292.0" stroke="#e9e8e4" stroke-width="1" stroke-linecap="round"/>
+<text x="578.3" y="308.0" font-size="11" fill="#8a8985" text-anchor="middle"><tspan x="578.3" dy="0.0">a million</tspan><tspan x="578.3" dy="13.8">years</tspan></text>
+<line x1="670.1" y1="90.0" x2="670.1" y2="292.0" stroke="#e9e8e4" stroke-width="1" stroke-linecap="round"/>
+<text x="670.1" y="308.0" font-size="11" fill="#8a8985" text-anchor="middle"><tspan x="670.1" dy="0.0">a billion</tspan><tspan x="670.1" dy="13.8">years</tspan></text>
+<text x="184.0" y="116.0" font-size="13" fill="#0b0b0b" text-anchor="end">10 matches</text>
+<rect x="196.0" y="102.0" width="52.3" height="22.0" rx="2" fill="#2a78d6" fill-opacity="0.9"/>
+<text x="256.3" y="118.0" font-size="12.5" fill="#52514e">8.5 minutes</text>
+<text x="184.0" y="156.0" font-size="13" fill="#0b0b0b" text-anchor="end">20 matches</text>
+<rect x="196.0" y="142.0" width="144.4" height="22.0" rx="2" fill="#2a78d6" fill-opacity="0.9"/>
+<text x="348.4" y="158.0" font-size="12.5" fill="#52514e">6 days</text>
+<text x="184.0" y="196.0" font-size="13" fill="#0b0b0b" text-anchor="end">30 matches</text>
+<rect x="196.0" y="182.0" width="236.4" height="22.0" rx="2" fill="#2a78d6" fill-opacity="0.9"/>
+<text x="440.4" y="198.0" font-size="12.5" fill="#52514e">17 years</text>
+<text x="184.0" y="236.0" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="600">40: Oleg's box</text>
+<rect x="196.0" y="222.0" width="328.5" height="22.0" rx="2" fill="#eb6834" fill-opacity="0.9"/>
+<text x="532.5" y="238.0" font-size="12.5" fill="#52514e">17.4 thousand years</text>
+<text x="184.0" y="276.0" font-size="13" fill="#0b0b0b" text-anchor="end">60 matches</text>
+<rect x="196.0" y="262.0" width="512.7" height="22.0" rx="2" fill="#2a78d6" fill-opacity="0.9"/>
+<text x="700.7" y="278.0" font-size="12.5" fill="#fcfcfb" text-anchor="end" font-weight="600">18 billion years</text>
+<line x1="705.0" y1="84.0" x2="705.0" y2="294.0" stroke="#e34948" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="699.0" y="146.0" font-size="11.5" fill="#e34948" text-anchor="end"><tspan x="699.0" dy="0.0">the world is</tspan><tspan x="699.0" dy="14.4">13.8 billion years old</tspan></text>
+<text x="28.0" y="338.0" font-size="12.5" fill="#0b0b0b" font-weight="600"><tspan x="28.0" dy="0.0">No law forbids the heads to line up again: every shake obeys the same laws both ways. Arithmetic does:</tspan><tspan x="28.0" dy="15.6">two arrangements are in order, and 2ⁿ in all. A gram of a cup has about 3·10²² atoms, not forty.</tspan></text>
+<text x="28.0" y="396.0" font-size="11" fill="#8a8985">Own arithmetic: the chance of order after a shake is 2 in 2ⁿ, so the wait is 2ⁿ⁻¹ shakes on average.</text>
+</svg>
