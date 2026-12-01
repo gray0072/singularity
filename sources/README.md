@@ -21,5 +21,10 @@ Material for writing new articles and translating existing ones. Not published c
   plan, not part of the series. The cycle is written (33–66) and so is the essay 67; the plan also holds the outline
   of the check of the marks (68).
 
+- [`stories/`](stories/) — plans of the stories (in Russian, the language of their originals): 01 *Not a Line by
+  Hand* (a developer in Stockholm, written), 02 *Expected Result* (a software tester who relocated in 2022) and
+  03 *Tolerance* (a CNC machinist in Ulyanovsk), with `network.ru.md`, which links their characters and shared days
+  and lists ideas for further stories.
+
 The originals are kept in Russian exactly as written and imported by the scripts in [`tools/`](../tools/)
 (see [SPEC.md](../SPEC.md), sections 5–6).

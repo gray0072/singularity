@@ -13,7 +13,7 @@ status: original
 chapters: 14
 ---
 
-<!-- Написаны главы 1–14 из 14 и послесловие. План: ../../../sources/story-plan.ru.md -->
+<!-- Написаны главы 1–14 из 14 и послесловие. План: ../../../sources/stories/01-not-a-line-by-hand.ru.md -->
 
 # Ни строчки руками
 
