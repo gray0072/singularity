@@ -22,5 +22,5 @@
 | [`en/`](en/) | конспекты по каждой записи и по прозе, портрет автора ([`author-profile.md`](en/author-profile.md)) | en |
 
 Блог и форум были публичными, а сайт закрыт с 2022 года, поэтому записи и все комментарии хранятся здесь полностью.
-Оригиналы загружаются скриптами `python tools/import_sqlru.py`, `python tools/import_forum.py` и
-`python tools/import_proza.py` (см. [SPEC.md](../../SPEC.md), раздел 5).
+Оригиналы загружаются скриптами `python tools/import/import_sqlru.py`, `python tools/import/import_forum.py` и
+`python tools/import/import_proza.py` (см. [SPEC.md](../../SPEC.md), раздел 4).

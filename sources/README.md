@@ -1,8 +1,11 @@
 # Source material
 
-Material for writing new articles and translating existing ones. Not published content of the series.
+The texts of Andrey Gordienko (Garya), the author of the original articles 01–15 of the Campfire Dialogues, and our
+notes on them. Material for writing and translating, not published content. Both parts of the repository draw on
+it: the [Campfire Dialogues](../dialogues/README.md) for his ideas, logic and voice, the
+[Stories](../stories/README.md) for the background of the series.
 
-- [`garya/`](garya/) — everything by Andrey Gordienko (Garya), the author of the original articles 01–15:
+- [`garya/`](garya/) — everything by Andrey Gordienko (Garya):
   - [`sqlru/`](garya/sqlru/) — the source: his blog on sql.ru, every post as published, with all the comments under
     it in full, the author's and the readers' (Russian originals), and the surviving pages of the forum thread the
     blog grew out of. sql.ru closed in 2022, so these pages and the
@@ -12,20 +15,9 @@ Material for writing new articles and translating existing ones. Not published c
   - [`en/`](garya/en/) — English analysis: one note per post, notes on the prose, and
     [`author-profile.md`](garya/en/author-profile.md), the synthesis of his worldview, logic and voice.
 
-- [`continuation-notes.md`](continuation-notes.md) — the record of the continuation, which was written for this
-  repository in the author's style, and not by the author: 16–32 by Claude Opus 5.5, 33–67 by Claude Fable 5.2
-  (both by Anthropic).
+The originals are kept in Russian exactly as written and imported by the scripts in [`tools/import/`](../tools/import/)
+(see [SPEC.md](../SPEC.md), sections 4–5).
 
-- [`next-evenings.md`](next-evenings.md) — the plan of the next cycle of evenings, Part VI "Just Chatter" (33–66),
-  drawn up by Claude Fable 5.2 (Anthropic); Russian version: [`next-evenings.ru.md`](next-evenings.ru.md). It is a
-  plan, not part of the series. The cycle is written (33–66) and so is the essay 67; the plan also holds the outline
-  of the check of the marks (68).
-
-- [`stories/`](stories/) — plans of the stories (in Russian, the language of their originals): fourteen linked
-  stories that show one transition from different sides, from 01 *Not a Line by Hand* (a developer in Stockholm,
-  written) to a software tester, a machinist, a retired draughtswoman, a call-centre agent, a truck driver, a
-  caregiver, a founder, a schoolgirl, a job-centre officer, a farmer, an AI agent, an AI researcher and a mayor.
-  `network.ru.md` lists them, their forms, how the characters are linked and the days they share.
-
-The originals are kept in Russian exactly as written and imported by the scripts in [`tools/`](../tools/)
-(see [SPEC.md](../SPEC.md), sections 5–6).
+The working notes of each part live with the part: the record of the continuation and the plans of the evenings in
+[`dialogues/notes/`](../dialogues/notes/), the plans of the stories and the network that links them in
+[`stories/plans/`](../stories/plans/).

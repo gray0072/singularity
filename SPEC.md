@@ -1,176 +1,113 @@
-# Singularity — Repository Specification
+# Repository specification
+
+Conventions for the whole repository. Each part has its own specification for its files:
+[`dialogues/SPEC.md`](dialogues/SPEC.md) (the articles of the Campfire Dialogues) and
+[`stories/SPEC.md`](stories/SPEC.md) (the stories). How to write is in [AGENTS.md](AGENTS.md) and the `AGENTS.md` of
+each part.
 
 ## 1. Purpose
 
-A multilingual collection of popular-science articles about the technological (evolutionary) singularity,
-written as the dialogue series **"Campfire Dialogues"** (*«Диалог у костра»*).
+A multilingual collection about the technological (evolutionary) singularity, in two parts:
 
-- The series was started in 2011–2012 on the sql.ru blog *«Технологическая сингулярность»* by
-  **Андрей Гордиенко** (Andrey Gordienko, nickname **Garya**): 15 numbered articles and 2 unnumbered posts.
-  sql.ru stopped working in March 2022; the blog survives only in the Wayback Machine:
+- **Campfire Dialogues** (*«Диалог у костра»*): popular-science essays told as evenings by a campfire. The series
+  was started in 2011–2012 on the sql.ru blog *«Технологическая сингулярность»* by **Андрей Гордиенко** (Andrey
+  Gordienko, nickname **Garya**): 15 numbered articles and 2 unnumbered posts. sql.ru stopped working in March 2022;
+  the blog survives only in the Wayback Machine:
   <https://web.archive.org/web/20181022050755/http://www.sql.ru/blogs/garya/>. Addresses on sql.ru are kept as
-  plain text, never as links (see §5).
-  The author today: [proza.ru/avtor/garya](https://proza.ru/avtor/garya), [stihi.ru/avtor/garya](https://stihi.ru/avtor/garya).
-- The blog was public, and sql.ru has been closed since 2022. The posts and all the comments under them, the
-  author's and the readers', are kept here in full; the author's authorship of 01–15 is stated on every page.
-- This repository continues the series in the same style and with the same ideas (see [AGENTS.md](AGENTS.md)).
-  **The continuation (16 onwards) is not written by Andrey Gordienko.** He is the author of articles 01–15 only.
-  Articles 16–32 were written by **Claude Opus 5.5**, an AI model made by Anthropic, imitating his style and method;
-  article 33 onwards (Part VI, "Just Chatter") is written the same way by **Claude Fable 5.2**, also by Anthropic;
-  every table of contents and the footer of every continuation article say so.
-  The author's views, including those he stated only in reader comments, and his later prose are collected in
-  [`sources/garya/`](sources/garya/) so new articles can follow them closely.
-- **English is the primary language** of the repository. Content is translated into other languages,
-  starting with **Russian**.
+  plain text, never as links (see §4). The author today: [proza.ru/avtor/garya](https://proza.ru/avtor/garya),
+  [stihi.ru/avtor/garya](https://stihi.ru/avtor/garya). **The continuation (16 onwards) is not written by Andrey
+  Gordienko**: 16–32 were written by **Claude Opus 5.5** and 33 onwards by **Claude Fable 5.2**, AI models made by
+  Anthropic, imitating his style and method; every table of contents and the footer of every continuation article
+  say so.
+- **Stories** (*«Истории»*): fourteen linked novellas about the same transition, each from inside one life, from the
+  early 2010s to the autumn of 2036. Written for this repository by AI models, each named at the end of its story;
+  Russian originals.
+
+The blog was public, and sql.ru has been closed since 2022. The posts and all the comments under them, the author's
+and the readers', are kept here in full; the author's authorship of 01–15 is stated on every page. His views,
+including those he stated only in reader comments, and his later prose are collected in
+[`sources/garya/`](sources/garya/) so that new texts can follow them closely.
 
 ## 2. Languages
 
-| Code | Role | Folder |
-|------|------|--------|
-| `en` | Primary language: repository docs, README, metadata, new articles by default | [`en/`](en/) |
-| `ru` | First translation; also the original language of articles 01–15 | [`ru/`](ru/) |
-| …    | Future languages (`de`, `es`, …) — same layout | `<code>/` |
+| Code | Role | Folders |
+|------|------|---------|
+| `en` | Primary language: repository docs, READMEs, metadata; original of dialogues 16 onwards | `dialogues/en/`, `stories/en/` |
+| `ru` | First translation; original of dialogues 01–15 and of the stories | `dialogues/ru/`, `stories/ru/` |
+| …    | Future languages (`de`, `es`, …), same layout | `<part>/<code>/` |
 
 Rules:
 
-- Language folders use ISO 639-1 codes.
-- Each article has a single **original** (`original_lang` in front matter). All other language versions
-  are translations of that original, not of each other. Articles 01–15: original `ru`.
-  New articles: original `en` unless written in Russian first.
-- Every language folder holds the same set of files with the same names. A missing text is a stub
-  with `status: pending` (see §4), never an absent file — so links between languages never break.
-- Repository-level files (`README.md`, `SPEC.md`, `AGENTS.md`, `images/README.md`) are in English.
+- Language folders use ISO 639-1 codes and sit inside a part: `dialogues/<lang>/`, `stories/<lang>/`.
+- Each text has a single **original** (`original_lang` in front matter). All other language versions are
+  translations of that original, not of each other.
+- A text has the same file name in every language folder. In `dialogues/` a missing text is a stub with
+  `status: pending`, so links between languages never break; in `stories/` a missing translation is absent until it
+  is made (see each part's SPEC).
+- Repository-level files (`README.md`, `SPEC.md`, `AGENTS.md`, the `README.md`, `AGENTS.md` and `SPEC.md` of each
+  part, `images/README.md`, `tools/README.md`) are in English.
 - **English files are English only.** No Cyrillic in English pages, tables of contents or READMEs: names, titles and
   links are given in English translation (*Technological Singularity*, Andrey Gordienko, "Russian"). The only
-  exceptions are instructions about Russian text itself: the glossary and the style quotes in `AGENTS.md`, the
-  table of original titles in §5, and source notes quoting the originals.
-  Each language folder has its own `README.md` — a table of contents in that language.
-- Source material by the author (original comments, prose) stays in **Russian**, exactly as written.
-  English analysis and translations of source material live in `sources/garya/en/`.
+  exceptions are instructions about Russian text itself: the glossary and the style quotes in `dialogues/AGENTS.md`,
+  the table of original titles in §4, source notes quoting the originals, and the names of Russian files.
+  Each language folder has its own `README.md`, a table of contents in that language.
+- Source material by the author (original comments, prose) stays in **Russian**, exactly as written. English
+  analysis and translations of source material live in `sources/garya/en/`. The plans of the stories are in Russian,
+  the language of their originals.
 
 ## 3. Repository layout
 
 ```
-README.md                  English overview + table of contents (all languages)
+README.md                  overview of the whole repository, both parts, who wrote what
 SPEC.md                    this file
-AGENTS.md                  instructions for AI agents and authors (style, persona, translation, conventions)
-CLAUDE.md                  pointer to AGENTS.md for Claude Code
-en/
-  README.md                English table of contents
-  01-introduction.md
-  ...
-ru/
-  README.md                Русское оглавление
-  01-introduction.md
-  ...
+AGENTS.md                  instructions for every agent and author; index of where to start
+CLAUDE.md                  imports AGENTS.md for Claude Code
+dialogues/                 Campfire Dialogues (dialogues/SPEC.md §1)
+  README.md                table of contents, every language
+  AGENTS.md, CLAUDE.md     how to write and translate an evening
+  SPEC.md                  conventions of the articles
+  glossary.md              the terms of the series
+  en/  ru/                 the articles, NN-slug.md, with a README.md table of contents in each
+  notes/                   continuation-notes.md, next-evenings.md, next-evenings.ru.md
+stories/                   Stories (stories/SPEC.md §1)
+  README.md                the list of the stories, every language
+  AGENTS.md, CLAUDE.md     how to write and translate a story
+  SPEC.md                  conventions of the stories
+  ru/                      the originals: README.md and one folder per story, NN-slug/
+  plans/                   network.ru.md and one plan per story, NN-slug.ru.md
 sources/
   README.md                what the source material is and how to use it
-  continuation-notes.md    record of the written continuation articles: conclusions, facts, images, deferrals
-  next-evenings.md         plan of Part VI "Just Chatter", 33–66, and of the check of the marks, 68 (not part of the series)
-  next-evenings.ru.md      the same plan in Russian
   garya/
     README.md              об авторе: ссылки, состав материалов (ru)
-    sqlru/                 source: the sql.ru blog — each post as published, article text + comments (ru)
+    sqlru/                 the sql.ru blog: each post as published, article text + comments (ru)
       01-introduction.md   same NN-slug as the article
       ...
       2012-05-17-seti-talk.md   unnumbered posts (date + slug)
       2009-09-15-apocalypse-scenario-thread.md   the forum thread the blog grew out of (surviving pages)
     proza/                 the author's later prose from proza.ru, Russian originals
-      podpolshchiki.md
-      dialogi-s-samim-soboj.md
     en/                    English analysis of everything above
       author-profile.md    the author: worldview, logic, voice, debating manner, life
       01-introduction.md   notes on an article + the author's comments under it
       ...
-      proza-podpolshchiki.md
-      proza-dialogi-s-samim-soboj.md
-images/                    shared, language-neutral images used by any language version
+images/                    shared, language-neutral images used by any part and language
   README.md                image registry: file, used in, source, license, author
-  venus-flytrap-closing.gif
-  world-population-growth.ru.png
 tools/
-  import_sqlru.py          blog importer: articles → ru/, posts with comments → sources/garya/sqlru/, charts → images/
-  import_forum.py          forum importer: the surviving pages of the sql.ru thread → sources/garya/sqlru/
-  import_proza.py          prose importer: proza.ru → sources/garya/proza/
-  figures.py               draws the continuation's diagrams and charts → images/<name>.svg and <name>.ru.svg
-  yard_sale.py             plays the game of matches of article 49 (fixed seed); its output is the data of two figures
+  README.md                what each script does and how to run it
+  import/                  importers of the author's texts (§4)
+    import_sqlru.py        blog: articles → dialogues/ru/, posts with comments → sources/garya/sqlru/, charts → images/
+    import_forum.py        forum: the surviving pages of the sql.ru thread → sources/garya/sqlru/
+    import_proza.py        prose: proza.ru → sources/garya/proza/
+  figures/                 our own figures (§6)
+    figures.py             draws the diagrams and charts → images/<name>.svg and <name>.ru.svg
+    yard_sale.py           plays the game of matches of article 49 (fixed seed); its output is the data of two figures
 ```
 
-## 4. Articles
-
-### 4.1 File naming
-
-`<lang>/<NN>-<slug>.md`
-
-- `NN` — two-digit sequence number in the series (`01`…`99`); it defines the reading order. The series is
-  meant to be read sequentially: later articles build on conclusions of earlier ones.
-  `01`–`15` are the author's originals; `16` onwards is the **continuation** written for this repository
-  (16–32 are written, in five parts; 33–66 are Part VI; 67 is the essay of Part VII; the next free number is `68`,
-  kept for the check of the marks).
-- `slug` — short English kebab-case name, **identical in every language** (`ru/02-anthropocentrism.md`
-  and `en/02-anthropocentrism.md` are the same article). Slugs never change once published.
-- Numbers are never reused or renumbered.
-
-### 4.2 Front matter
-
-```yaml
----
-id: 02                          # same as NN in the file name
-slug: anthropocentrism          # same as in the file name
-title: "Антропоцентризм"        # title in this language
-lang: ru                        # language of this file
-original_lang: ru               # language of the original
-series: "Диалог у костра"       # series name in this language ("Campfire Dialogues" in en)
-published: 2011-10-14           # date of first publication of the original
-tags: ["антропоцентризм"]       # tags in this language
-source: sql.ru/blogs/garya/1053                   # only for 01–15: the address on the closed sql.ru, plain text
-archive: https://web.archive.org/web/.../1053       # only for articles 01–15
-author: "Андрей Гордиенко (Garya)"                  # in the language of the file
-author_url: https://proza.ru/avtor/garya
-sqlru: ../sources/garya/sqlru/02-anthropocentrism.md         # the post on sql.ru with its comments
-notes: ../sources/garya/en/02-anthropocentrism.md           # source notes, if any
-status: pending                 # original | translated | reviewed | pending
----
-```
-
-A continuation article has no `source`/`archive`/`author` fields and adds instead:
-
-```yaml
-original_lang: en
-continuation: true              # written for this repository, not by the original author
-part: II                        # part of the continuation: I–VII
-builds_on: [04, 08, 11, 22]     # articles whose conclusions it relies on
-form: essay                     # optional: essay | fantasy, for an article outside the campfire form (Parts V, VII)
-```
-
-In every table of contents continuation articles are listed in a separate *Continuation* / *Продолжение* block
-and marked as such.
-
-`status`: `original` — this file is the original text; `pending` — stub, the text is not here yet;
-`translated` — translated, not yet proofread by a native speaker; `reviewed` — proofread and approved.
-When the original changes, its translations go back to `translated` and are re-checked.
-
-A `pending` stub contains the front matter, the H1, a two-to-three sentence abstract in that language,
-a link to the archived original (for 01–15) and the marker `<!-- import:pending -->`.
-
-### 4.3 Body
-
-- `# <Title>` — the only H1, equal to `title`. No number in the heading.
-- Dialogue lines start with an em dash and a space: `— Текст реплики, — сказал Андрей.` (never a hyphen:
-  in Markdown `- ` starts a list). One line of dialogue per paragraph, blank line between paragraphs.
-- Emphasis: `*italic*`. The key conclusion of the evening: `**bold**`. `<sup>`/`<sub>` allowed.
-- Links to other articles are relative and stay inside the same language: `[антропоцентризм](02-anthropocentrism.md)`.
-- External links point to the original source; if it is dead, to its Wayback Machine snapshot.
-- Footer — an author line (links to the author and to his comments under the article), then the navigation line:
-  `[← 01](./01-introduction.md) · [Contents](./README.md) · [03 →](./03-mind-and-intelligence.md)`
-  (in Russian: `Оглавление`).
-
-## 5. Import of the originals
+## 4. Import of the originals
 
 The originals are imported by scripts (standard library only). The blog and the forum were public, and sql.ru has
 been closed since 2022, so the posts and all the comments are kept in full; the author's own texts stay his.
 
-- `python tools/import_sqlru.py` imports the blog from pinned Wayback Machine snapshots:
+- `python tools/import/import_sqlru.py` imports the blog from pinned Wayback Machine snapshots:
   1. decodes `windows-1251`, takes the title, date, tags and the article body (no site chrome);
   2. converts HTML to Markdown: `<br>` → paragraphs, `<b>`/`<font>` → `**bold**`, `<i>`/`<u>` → `*italic*`,
      `<sup>`/`<sub>` kept, Wayback prefixes stripped; links to other posts of the blog become relative links;
@@ -178,20 +115,20 @@ been closed since 2022, so the posts and all the comments are kept in full; the 
      downloads the author's own charts that survive in the archive into `images/`;
   4. normalises dialogue typography only (`- ` → `— `, ` - ` → ` — `). The wording is kept as is; editorial
      fixes go in separate commits;
-  5. fills the `ru/NN-slug.md` stubs (`status: original`, author line, navigation);
+  5. fills the `dialogues/ru/NN-slug.md` stubs (`status: original`, author line, navigation);
   6. writes `sources/garya/sqlru/<name>.md` for every post — the blog page as published: the post text, then
      all the comments under it in full, the author's marked as his. `--skip-articles` rebuilds these pages without
-     touching `ru/`;
+     touching `dialogues/ru/`;
   7. since sql.ru is closed, rewrites every link to it: links to posts of the blog become relative links to the
      copies in this repository, pages that the Wayback Machine kept (its `ARCHIVED_PAGES` table) link to the
      archive, and all other addresses stay as plain text in a code span.
-- `python tools/import_forum.py` imports the forum thread «Вот, решил процитировать на ПТ сценарий апокалипсиса...»
+- `python tools/import/import_forum.py` imports the forum thread «Вот, решил процитировать на ПТ сценарий апокалипсиса...»
   (sql.ru, «Просто треп», thread 695766), which Garya started on 15 September 2009 and from which the blog grew. Of its
   568 pages only 40 survive in the Wayback Machine (1, 2, 269–271, 465–468, 496–505, 540–568 with gaps); the script
   takes every message on them, the author's and the readers', in full and in order, marks the gaps between pages,
   turns forum quotes into Markdown quotes and handles links to sql.ru as above. It writes
   `sources/garya/sqlru/2009-09-15-apocalypse-scenario-thread.md` (958 messages, 292 by Garya, 2009–2017).
-- `python tools/import_proza.py` imports the books «Подпольщики» and «Диалоги с самим собой» from
+- `python tools/import/import_proza.py` imports the books «Подпольщики» and «Диалоги с самим собой» from
   [proza.ru/avtor/garya](https://proza.ru/avtor/garya): one Markdown file per book, one `##` per chapter.
 
 Already imported files are skipped unless `--force`; `--root DIR` writes the same tree elsewhere (dry run).
@@ -220,36 +157,35 @@ The two unnumbered posts are announcements, not articles of the series; they exi
 (the SETI post carries the largest comment discussion of the blog). The forum thread is not a post of the blog but
 its prehistory; it too exists only as a source with a note.
 
-## 6. Source material (`sources/`)
+## 5. Source material (`sources/`)
 
 Material for writing and translating, not published content of the series.
 
 - `sources/garya/sqlru/` (the source: the blog on sql.ru, posts with comments) and `sources/garya/proza/` hold
-  the author's original texts in Russian, untouched. `ru/` holds the same articles as the edition of the series:
+  the author's original texts in Russian, untouched. `dialogues/ru/` holds the same articles as the edition of the series:
   editorial fixes go there, while `sqlru/` stays as published.
 - `sources/garya/en/` holds the English analysis. One file per post: `NN-slug.md` (same name as the article),
   or `YYYY-MM-DD-slug.md` for unnumbered posts. One `proza-<book>.md` per book. A post file has: metadata, summary,
   key theses, staging and devices, terms, sources and images, **the author in the comments** (objection → his
   answer, grouped by topic), voice and personality, open threads.
 - [`sources/garya/en/author-profile.md`](sources/garya/en/author-profile.md) is the synthesis: worldview, chain of
-  conclusions, logic, voice, debating manner, life experience. [AGENTS.md](AGENTS.md) relies on it.
+  conclusions, logic, voice, debating manner, life experience. [`dialogues/AGENTS.md`](dialogues/AGENTS.md) relies on it.
 - Notes are written in our own words with short quotes. Readers' comments are paraphrased, without names.
-- [`sources/continuation-notes.md`](sources/continuation-notes.md) records every written continuation article: what
-  it established, the facts and images it used, and the topics it deferred to later articles. It is updated in the
-  same commit as the article (see AGENTS.md §4).
+- Working notes of each part live in the part: [`dialogues/notes/`](dialogues/notes/) (the record of the
+  continuation, the plans of the evenings) and [`stories/plans/`](stories/plans/) (the plans and the network of the stories).
 
-## 7. Images
+## 6. Images
 
-- All images live in one shared folder, [`images/`](images/), and are referenced from any language as
-  `../images/<name>`. An image is stored once, however many articles or languages use it
+- All images live in one shared folder, [`images/`](images/), and are referenced by a relative path
+  (`../../images/<name>` from an article, `../../../images/<name>` from a chapter of a story). An image is stored once, however many articles or languages use it
   (the original blog itself reused one chart in articles 10 and 13).
 - Names describe the content, not the article: `venus-flytrap-closing.gif`, `brain-simulation-forecast.svg`
   (not `article-05-image-1.png`). English kebab-case.
 - Images without text are language-neutral. If an image contains text, keep the source neutral where possible
   (SVG with text layers) and add localized variants with a language suffix: `world-population-growth.png` (en),
   `world-population-growth.ru.png`. An article uses the variant for its language, falling back to the neutral one.
-- Our own diagrams and charts are drawn by [`tools/figures.py`](tools/figures.py) (standard library only):
-  one function per figure, labels for every language in one place, `python tools/figures.py [NAME ...]`
+- Our own diagrams and charts are drawn by [`tools/figures/figures.py`](tools/figures/figures.py) (standard library
+  only): one function per figure, labels for every language in one place, `python tools/figures/figures.py [NAME ...]`
   rewrites the SVG files. Edit the script, not the SVG.
 - Formats: SVG for charts and diagrams, PNG for illustrations, JPEG for photos, GIF only for animations.
   Keep files under ~500 KB.
@@ -260,32 +196,26 @@ Material for writing and translating, not published content of the series.
   credited to him.
 - Alt text is written in the language of the article.
 
-## 8. README and tables of contents
+## 7. Tools
 
-- [`README.md`](README.md) (English): short description, how to read the series, the table of contents with
-  links to every language version, the status of each.
-- `<lang>/README.md`: the same table of contents in that language.
-- Adding, renaming or changing the status of an article updates all tables of contents in the same commit.
+- Python, standard library only; run from the repository root: `python tools/<group>/<script>.py`. On Windows set
+  `PYTHONIOENCODING=utf-8` for scripts that print Russian.
+- Every script finds the repository root from its own location, so it works from any current directory; the
+  importers take `--root DIR` to write the same tree elsewhere (dry run).
+- [`tools/README.md`](tools/README.md) lists the scripts and their commands.
 
-## 9. Workflow
-
-1. **New article.** Read [`sources/garya/en/author-profile.md`](sources/garya/en/author-profile.md) and the notes of
-   the articles it builds on. Write the original (default `en/`), take the next number and a slug, follow the
-   style in [AGENTS.md](AGENTS.md). Create `pending` stubs for the other languages. Update all tables of contents.
-   For a continuation article, follow the step-by-step list in AGENTS.md §4 and update
-   [`sources/continuation-notes.md`](sources/continuation-notes.md).
-2. **Translation.** Replace the stub with the translation, set `status: translated`, keep the slug, the
-   structure, links and images. Use the glossary in [AGENTS.md](AGENTS.md).
-3. **Review.** A native speaker proofreads and sets `status: reviewed`.
-
-## 10. Roadmap
+## 8. Roadmap
 
 1. Repository skeleton, spec, agent instructions, stubs — **done**.
 2. English notes on all 17 posts and the author's prose; the author profile — **done**.
-3. Import the originals: `tools/import_sqlru.py` and `tools/import_proza.py` — **done**; all comments in full — **done**.
+3. Import the originals and all comments in full — **done**.
 4. Redraw the remaining charts (articles 05, 08, 10, 11) as SVG; replace the third-party picture of 09.
-5. Translate 01–15 into English (`en/`).
-6. Write the continuation in five parts: I. Re-examining the foundations (16–20), II. Machines today (21–23), III. Economy and people (24–26), IV. The transition and after (27–30, ending with dated forecasts for 2031, 2036 and 2041), V. The new keeper (31: an essay by the model that wrote the continuation; 32: a fantasy set in 2041). Written: 16–32 — **done**; the Russian translations of 16–30 are reviewed, of 31–32 await review.
-7. Part VI, "Just Chatter" (33 onwards), written by Claude Fable 5.2: campfire evenings that start from questions off the topic; the plan is [`sources/next-evenings.md`](sources/next-evenings.md). Written: 33–66, the whole cycle; their Russian translations await review. Part VII (67): an essay in which that model speaks in its own voice and puts its own odds beside Andrey's marks — **done**.
-8. New evenings (about 2028, from 68): check the dated forecasts of 27–30, the marks and prohibitions of Part VI and the second column of odds of 67 honestly, and add new ones.
+5. Translate dialogues 01–15 into English.
+6. The continuation of the dialogues, Parts I–V (16–32, Claude Opus 5.5) — **done**; Part VI, "Just Chatter" (33–66),
+   and the essay of Part VII (67), Claude Fable 5.2 — **done**. Russian translations of 16–30 reviewed, of 31–67
+   awaiting review.
+7. The stories: 01 *Not a Line by Hand* — **done**; 02–14 planned in [`stories/plans/`](stories/plans/), 02 and 03
+   first; then English translations.
+8. New evenings (about 2028, from 68): check the dated forecasts of 27–30, the marks and prohibitions of Part VI, the
+   second column of odds of 67 and the marks of the stories honestly, and add new ones.
 9. Further languages.

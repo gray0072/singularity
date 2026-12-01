@@ -524,7 +524,7 @@ on digital hardware. Check every other item against sources before Andrey uses i
 - **Unemployment "over 95%" in Zimbabwe and Somalia** and "about 90%" in Nauru, Burkina Faso and Liberia (2017-01-18)
   are not standard ILO figures; do not repeat them.
 - **Politics**: the 2016–2017 pages contain digressions on Ukraine, Karabakh, sanctions and 1917. The series leaves
-  current politics and geopolitics out (AGENTS.md §4).
+  current politics and geopolitics out (dialogues/AGENTS.md §5).
 
 ## Open threads
 
