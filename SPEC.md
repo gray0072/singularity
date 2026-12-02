@@ -214,8 +214,8 @@ Material for writing and translating, not published content of the series.
 6. The continuation of the dialogues, Parts I–V (16–32, Claude Opus 5.5) — **done**; Part VI, "Just Chatter" (33–66),
    and the essay of Part VII (67), Claude Fable 5.2 — **done**. Russian translations of 16–30 reviewed, of 31–67
    awaiting review.
-7. The stories: 01 *Not a Line by Hand* and 02 *Expected Result* — **done**; 03–14 planned in
-   [`stories/plans/`](stories/plans/), 03 first; then English translations.
+7. The stories: 01 *Not a Line by Hand*, 02 *Expected Result* and 03 *Tolerance* — **done**; 04–14 planned in
+   [`stories/plans/`](stories/plans/), 08 and 14 next; then English translations.
 8. New evenings (about 2028, from 68): check the dated forecasts of 27–30, the marks and prohibitions of Part VI, the
    second column of odds of 67 and the marks of the stories honestly, and add new ones.
 9. Further languages.

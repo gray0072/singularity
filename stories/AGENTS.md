@@ -31,14 +31,16 @@ ordinary prose about the real world and its most likely continuation. A term of 
 afterword only with its plain meaning next to it.
 
 **Who writes them.** Not Andrey Gordienko, and not the models that wrote the dialogues unless they say so: each
-story names the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand* (01)
-and *Expected Result* (02) were written by **Claude Opus 5.5** (Anthropic) in November and December 2026.
+story names the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand* (01),
+*Expected Result* (02) and *Tolerance* (03) were written by **Claude Opus 5.5** (Anthropic) in November and December
+2026.
 
 | № | Story | Hero | Plan | State |
 |---|-------|------|------|-------|
 | 01 | Not a Line by Hand | Semyon, developer, Stockholm | [plan](plans/01-not-a-line-by-hand.ru.md) | written (14 chapters and an afterword), Russian original |
 | 02 | Expected Result | Ira, software tester, Ulyanovsk to Porto | [plan](plans/02-expected-result.ru.md) | written (12 chapters and an afterword), Russian original |
-| 03–14 | see [README.md](README.md) | | [network](plans/network.ru.md) | planned; 03 *Tolerance* first |
+| 03 | Tolerance | Kolya, machinist and setter, Ulyanovsk | [plan](plans/03-tolerance.ru.md) | written (12 chapters and an afterword), Russian original |
+| 04–14 | see [README.md](README.md) | | [network](plans/network.ru.md) | planned; 08 *Scale* and 14 *Capacity* next |
 
 The order of writing, if not all are written (network §2): 02 and 03 (the family core), 08 and 14 (capital and
 politics), 05 (a poor country), 04 (the precedent), 12 (the machine's view), the rest as wished.
