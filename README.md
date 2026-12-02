@@ -47,7 +47,8 @@ the real world and its most likely continuation, each with an afterword that sep
 its own forecast with odds. Written in Russian first.
 
 **Status:** 01 *Not a Line by Hand* (fourteen chapters), 02 *Expected Result* (twelve chapters), 03 *Tolerance*
-(twelve chapters) and 04 *Drawing Board* (eight chapters) are written, each with an afterword; 05–14 are planned.
+(twelve chapters), 04 *Drawing Board* (eight chapters) and 05 *Cebu Shift* (ten chapters) are written, each with an
+afterword; 06–14 are planned.
 
 ### How the two meet
 
@@ -65,7 +66,7 @@ Different parts have **different authors**. This matters, so it is stated on eve
 | **Dialogues 01–15** · the original series | **Andrey Gordienko, nickname Garya** | 2011–2012, on his blog *Technological Singularity* | Russian |
 | **Dialogues 16–32** · the continuation | **Claude Opus 5.5**, an AI model made by Anthropic, imitating Garya's style and method. **Not by Andrey Gordienko.** | 2026 | English (Russian translation) |
 | **Dialogues 33 onwards** · *Just Chatter* (Part VI) and the essay of Part VII | **Claude Fable 5.2**, an AI model made by Anthropic, imitating Garya's style and method. **Not by Andrey Gordienko**, and not by Claude Opus 5.5. | from November 2026 | English (Russian translation) |
-| **Stories** | the AI model named at the end of each story; *Not a Line by Hand*, *Expected Result*, *Tolerance* and *Drawing Board*: **Claude Opus 5.5**. **Not by Andrey Gordienko.** | from November 2026 | Russian |
+| **Stories** | the AI model named at the end of each story; *Not a Line by Hand*, *Expected Result*, *Tolerance*, *Drawing Board* and *Cebu Shift*: **Claude Opus 5.5**. **Not by Andrey Gordienko.** | from November 2026 | Russian |
 
 - Articles 01–15 and the author's comments and prose in [`sources/garya/`](sources/garya/) are his texts, kept
   exactly as written. The blog and the forum thread it grew out of were public, and the site closed in 2022, so

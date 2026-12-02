@@ -33,7 +33,7 @@ practical guide for a person in the hero's trade.
 | 02 | Expected Result | Ira, software tester (b. 1988) | Ulyanovsk → Yerevan → Novi Sad → Porto | the one who checks the machine | [ru](ru/02-expected-result/README.md) | *(pending)* |
 | 03 | Tolerance | Kolya, machinist (b. 1983) | Ulyanovsk | hands, which the machine reaches last | [ru](ru/03-tolerance/README.md) | *(pending)* |
 | 04 | Drawing Board | Tatyana Ivanovna, former draughtswoman (b. 1961) | Ulyanovsk | the one the machine already replaced, in the 1990s | [ru](ru/04-drawing-board/README.md) | *(pending)* |
-| 05 | Cebu Shift | Tin, call-centre agent (b. 1996) | Cebu → Japan | a poor country whose way up is closing | *(planned)* | |
+| 05 | Cebu Shift | Tin, call-centre agent (b. 1996) | Cebu → Japan | a poor country whose way up is closing | [ru](ru/05-cebu-shift/README.md) | *(pending)* |
 | 06 | Long Haul | Seryoga, truck driver (b. 1983) | the United States | physical work that the machine takes piece by piece | *(planned)* | |
 | 07 | Hands That Are Needed | Analyn, caregiver (b. 1992) | Japan | work of which there is more | *(planned)* | |
 | 08 | Scale | Ethan, founder and billionaire (b. 1992) | San Francisco | the crest of the wave: capital | *(planned)* | |
@@ -48,8 +48,9 @@ practical guide for a person in the hero's trade.
 2036, and an afterword. 02 is written in full: twelve chapters, from November 2011 to the autumn of 2036, and an
 afterword. 03 is written in full: twelve chapters, from September 2003 to the autumn of 2036, and an afterword. 04 is
 written in full: eight monologues from November 2027 to the autumn of 2036, each with a story from 1979–2018, and an
-afterword. All four are Russian originals; the English translations are pending. 05–14 are planned: their plans and the
-network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
+afterword. 05 is written in full: ten night shifts from September 2016 to the autumn of 2036, eight in Cebu and two in
+Japan, and an afterword. All five are Russian originals; the English translations are pending. 06–14 are planned: their
+plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
 
@@ -72,7 +73,7 @@ network that links them are in [`plans/`](plans/) (in Russian, the language of t
 
 The stories are not by Andrey Gordienko, the author of the original articles 01–15 of the series. Each story names
 the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand*, *Expected Result*,
-*Tolerance* and *Drawing Board* were written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say
+*Tolerance*, *Drawing Board* and *Cebu Shift* were written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say
 so as well: a story about AI tools, written by an AI made by a company that makes such tools, has an interest, and the
 reader may take a tenth off its forecast.
 
