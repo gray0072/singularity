@@ -30,7 +30,7 @@ practical guide for a person in the hero's trade.
 | № | Story | Hero | Where | Side of the wave | Russian (original) | English |
 |---|-------|------|-------|------------------|--------------------|---------|
 | 01 | Not a Line by Hand | Semyon, developer (b. 1988) | Stockholm | the one who builds the machine | [ru](ru/01-not-a-line-by-hand/README.md) | *(pending)* |
-| 02 | Expected Result | Ira, software tester (b. 1988) | Ulyanovsk → Yerevan → Novi Sad → Porto | the one who checks the machine | *(being written)* | |
+| 02 | Expected Result | Ira, software tester (b. 1988) | Ulyanovsk → Yerevan → Novi Sad → Porto | the one who checks the machine | [ru](ru/02-expected-result/README.md) | *(pending)* |
 | 03 | Tolerance | Kolya, machinist (b. 1983) | Ulyanovsk | hands, which the machine reaches last | *(planned)* | |
 | 04 | Drawing Board | Tatyana Ivanovna, former draughtswoman (b. 1961) | Ulyanovsk | the one the machine already replaced, in the 1990s | *(planned)* | |
 | 05 | Cebu Shift | Tin, call-centre agent (b. 1996) | Cebu → Japan | a poor country whose way up is closing | *(planned)* | |
@@ -45,8 +45,8 @@ practical guide for a person in the hero's trade.
 | 14 | Capacity | Ingrid, mayor, then member of parliament (b. 1979) | the north of Sweden | a politician: one decision for thousands | *(planned)* | |
 
 **Status:** 01 is written in full: fourteen chapters, from November 2026 back to 2010 and forward to the autumn of
-2036, and an afterword (Russian original; the English translation is pending). 02 is being written. 03–14 are
-planned: their plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the
+2036, and an afterword. 02 is written in full: twelve chapters, from November 2011 to the autumn of 2036, and an
+afterword. Both are Russian originals; the English translations are pending. 03–14 are planned: their plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the
 originals).
 
 ## How the stories relate to each other and to the series
@@ -69,8 +69,8 @@ originals).
 ## Who wrote them
 
 The stories are not by Andrey Gordienko, the author of the original articles 01–15 of the series. Each story names
-the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand* was written by
-**Claude Opus 5.5**, an AI model made by Anthropic. Its afterword says so as well: a story about AI tools, written by
+the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand* and *Expected
+Result* were written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say so as well: a story about AI tools, written by
 an AI made by a company that makes such tools, has an interest, and the reader may take a tenth off its forecast.
 
 All characters and the companies they work for are invented, as is everything that happens after November 2026 and

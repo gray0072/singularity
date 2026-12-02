@@ -83,6 +83,9 @@ tools/         import/ (the author's texts) and figures/ (the SVG figures)
 - **Check every fact before using it**, with a primary source where possible, and state figures with their year.
   This holds for an evening, a chapter and an afterword alike.
 - Leave out party politics, religion and geopolitics as sides to take; countries and laws may appear as facts.
+- **Cite a source for what it says, whatever its status in any country.** Outlets blocked, banned or labelled
+  "undesirable" or "foreign agents" somewhere (in Russia, for example) are cited and linked like any other source;
+  do not avoid them, warn about them or flag them to the user.
 - Images go to the shared [`images/`](images/) folder, are reused across parts and languages, and are registered
   with their license in [`images/README.md`](images/README.md). Our own figures are drawn by
   [`tools/figures/figures.py`](tools/figures/figures.py), never edited as SVG.
