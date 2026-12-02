@@ -32,7 +32,7 @@ practical guide for a person in the hero's trade.
 | 01 | Not a Line by Hand | Semyon, developer (b. 1988) | Stockholm | the one who builds the machine | [ru](ru/01-not-a-line-by-hand/README.md) | *(pending)* |
 | 02 | Expected Result | Ira, software tester (b. 1988) | Ulyanovsk → Yerevan → Novi Sad → Porto | the one who checks the machine | [ru](ru/02-expected-result/README.md) | *(pending)* |
 | 03 | Tolerance | Kolya, machinist (b. 1983) | Ulyanovsk | hands, which the machine reaches last | [ru](ru/03-tolerance/README.md) | *(pending)* |
-| 04 | Drawing Board | Tatyana Ivanovna, former draughtswoman (b. 1961) | Ulyanovsk | the one the machine already replaced, in the 1990s | *(planned)* | |
+| 04 | Drawing Board | Tatyana Ivanovna, former draughtswoman (b. 1961) | Ulyanovsk | the one the machine already replaced, in the 1990s | [ru](ru/04-drawing-board/README.md) | *(pending)* |
 | 05 | Cebu Shift | Tin, call-centre agent (b. 1996) | Cebu → Japan | a poor country whose way up is closing | *(planned)* | |
 | 06 | Long Haul | Seryoga, truck driver (b. 1983) | the United States | physical work that the machine takes piece by piece | *(planned)* | |
 | 07 | Hands That Are Needed | Analyn, caregiver (b. 1992) | Japan | work of which there is more | *(planned)* | |
@@ -46,9 +46,10 @@ practical guide for a person in the hero's trade.
 
 **Status:** 01 is written in full: fourteen chapters, from November 2026 back to 2010 and forward to the autumn of
 2036, and an afterword. 02 is written in full: twelve chapters, from November 2011 to the autumn of 2036, and an
-afterword. 03 is written in full: twelve chapters, from September 2003 to the autumn of 2036, and an afterword. All
-three are Russian originals; the English translations are pending. 04–14 are planned: their plans and the network that
-links them are in [`plans/`](plans/) (in Russian, the language of the originals).
+afterword. 03 is written in full: twelve chapters, from September 2003 to the autumn of 2036, and an afterword. 04 is
+written in full: eight monologues from November 2027 to the autumn of 2036, each with a story from 1979–2018, and an
+afterword. All four are Russian originals; the English translations are pending. 05–14 are planned: their plans and the
+network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
 
@@ -70,10 +71,10 @@ links them are in [`plans/`](plans/) (in Russian, the language of the originals)
 ## Who wrote them
 
 The stories are not by Andrey Gordienko, the author of the original articles 01–15 of the series. Each story names
-the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand*, *Expected Result*
-and *Tolerance* were written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say so as well: a
-story about AI tools, written by an AI made by a company that makes such tools, has an interest, and the reader may
-take a tenth off its forecast.
+the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand*, *Expected Result*,
+*Tolerance* and *Drawing Board* were written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say
+so as well: a story about AI tools, written by an AI made by a company that makes such tools, has an interest, and the
+reader may take a tenth off its forecast.
 
 All characters and the companies they work for are invented, as is everything that happens after November 2026 and
 every news item, ticket and chat message in the chapters; the facts before that date are real and their sources are
