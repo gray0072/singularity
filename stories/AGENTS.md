@@ -65,7 +65,9 @@ politics), 05 (a poor country), 04 (the precedent), 12 (the machine's view), the
 
 1. [`plans/network.ru.md`](plans/network.ru.md), all of it: the forms (§3), the links between heroes (§5), the
    shared days (§6) and what must agree with story 01 (§8).
-2. The plan of your story in [`plans/`](plans/), all of it.
+2. The plan of your story in [`plans/`](plans/): its common sections (idea, voice and form, hero, money and
+   numbers, motifs, the world around) and your chapter's section in full; of the facts section and the other
+   chapters' sections, what your chapter uses (find it by search). The afterword's writer reads the whole plan.
 3. Story 01, [*Not a Line by Hand*](ru/01-not-a-line-by-hand/README.md), as the measure of tone and accessibility,
    and its afterword as the model of an afterword.
 4. Every chapter of your story written so far. Ages, dates, numbers and repeated lines carry over from chapter to
@@ -104,7 +106,10 @@ politics), 05 (a poor country), 04 (the precedent), 12 (the machine's view), the
 - **The original is Russian** (`original_lang: ru`): these are the lives of Russian speakers or are told for them.
   The English translation keeps the same chapters and the same number of paragraphs.
 - **A plan is not a text.** Plans were written quickly and from memory; check every fact a plan gives before using
-  it, and when the chapter departs from the plan, correct the plan in the same commit.
+  it, and when the chapter departs from the plan, correct the plan in the same commit: change the lines of the
+  chapter's section that the text contradicts. Do not append to the plan a note retelling the written chapter
+  (*«Как написано»*): the chapter itself is the record, and the next chapter's writer reads it anyway (§3). Such
+  notes grew the plan of story 07 to 160 KB, read again by every later agent.
 
 ## 5. Writing a chapter, step by step
 
@@ -121,3 +126,24 @@ politics), 05 (a poor country), 04 (the precedent), 12 (the machine's view), the
    other story) in the same commit. A fix to an already written story is a separate commit.
 8. **The user is a native Russian speaker and proofreads.** Corrections go into the Russian original, whose
    `status` stays `original`; `reviewed` is set on a translation once a native speaker has read it (SPEC §3).
+
+## 6. Writing a whole story: order and pace
+
+A story of 8–10 chapters took about 2 h 20 min (05, 06); story 07 took 3 hours, because its plan had swollen, it
+was checked by two reviewers whose fifty remarks were all applied, and the afterword's review was applied in full.
+The order that keeps it short:
+
+1. **Prepare the plan** (one agent): check its facts, and put into each chapter's section what the chapter will need
+   and could only get from the web: the weather and the sunrise on its date, exchange rates, prices, the wording of
+   documents. A chapter's writer then checks only what is new in the chapter.
+2. **Chapters**, one agent each, in order (§3, §5). Give the agents one short brief in a file, the same for every
+   chapter, and in the prompt only the chapter's number and what is special about it (a shared day, a rhyme).
+3. **One review of the chapters**: one reviewer for facts, consistency with the other stories and language together.
+   Apply every required fix; of the desirable ones only those that change the sense, remove a mistake or make a
+   place clear to a reader who has not read the other stories. Style remarks are left to the user's proofreading.
+4. **The afterword**, then **one review of it**, applied the same way. The fixing agent does not search again for
+   facts the review did not question.
+5. **Lists and the commit** (§5, steps 6–7).
+
+Every reviewer is told in its prompt to write its full report to a file in the scratchpad and to return only the
+verdict and the path: a report returned in the message has to be asked for again to be passed to the fixing agent.
