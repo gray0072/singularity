@@ -36,7 +36,7 @@ practical guide for a person in the hero's trade.
 | 05 | Cebu Shift | Tin, call-centre agent (b. 1996) | Cebu → Japan | a poor country whose way up is closing | [ru](ru/05-cebu-shift/README.md) | *(pending)* |
 | 06 | Long Haul | Seryoga, truck driver (b. 1983) | the United States | physical work that the machine takes piece by piece | [ru](ru/06-long-haul/README.md) | *(pending)* |
 | 07 | Hands That Are Needed | Analyn, caregiver (b. 1992) | Japan | work of which there is more | [ru](ru/07-hands-that-are-needed/README.md) | *(pending)* |
-| 08 | Scale | Ethan, founder and billionaire (b. 1992) | San Francisco | the crest of the wave: capital | *(planned)* | |
+| 08 | Scale | Ethan, founder and billionaire (b. 1992) | San Francisco | the crest of the wave: capital | [ru](ru/08-scale/README.md) | *(pending)* |
 | 09 | Friend | Semyon's daughter (b. 2020) | Stockholm | growing up inside the change | *(planned)* | |
 | 10 | Go-Between | Petra, job-centre officer (b. 1975) | Baden-Württemberg | the state that helps the displaced and is displaced itself | *(planned)* | |
 | 11 | Field | Vitya, farmer (b. 1980) | a village near Ulyanovsk | the machine that fills the emptiness | *(planned)* | |
@@ -51,8 +51,9 @@ written in full: eight monologues from November 2027 to the autumn of 2036, each
 afterword. 05 is written in full: ten night shifts from September 2016 to the autumn of 2036, eight in Cebu and two in
 Japan, and an afterword. 06 is written in full: ten days on the road or near it, from January 2016 to the autumn of
 2036, and an afterword. 07 is written in full: nine days in a nursing home near Nagoya and one on Bohol, from December
-2019 to the autumn of 2036, and an afterword. All seven are Russian originals; the English translations are pending.
-08–14 are planned: their
+2019 to the autumn of 2036, and an afterword. 08 is written in full: ten days from March 2025 to the autumn of 2036,
+in Ohio, Austin and San Francisco, each opening with what the hero said in public that day, and an afterword. All
+eight are Russian originals; the English translations are pending. 09–14 are planned: their
 plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
