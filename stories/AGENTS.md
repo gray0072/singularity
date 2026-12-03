@@ -32,7 +32,8 @@ afterword only with its plain meaning next to it.
 
 **Who writes them.** Not Andrey Gordienko, and not the models that wrote the dialogues unless they say so: each
 story names the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand* (01),
-*Expected Result* (02), *Tolerance* (03), *Drawing Board* (04), *Cebu Shift* (05) and *Long Haul* (06) were written by
+*Expected Result* (02), *Tolerance* (03), *Drawing Board* (04), *Cebu Shift* (05), *Long Haul* (06) and *Hands That
+Are Needed* (07) were written by
 **Claude Opus 5.5** (Anthropic) in November and December 2026.
 
 | № | Story | Hero | Plan | State |
@@ -43,7 +44,8 @@ story names the model that wrote it at the end of its last chapter and of its af
 | 04 | Drawing Board | Tatyana Ivanovna, former draughtswoman, Ulyanovsk | [plan](plans/04-drawing-board.ru.md) | written (8 chapters and an afterword), Russian original |
 | 05 | Cebu Shift | Tin, call-centre agent, Cebu to Japan | [plan](plans/05-cebu-shift.ru.md) | written (10 chapters and an afterword), Russian original |
 | 06 | Long Haul | Seryoga, truck driver, the United States | [plan](plans/06-long-haul.ru.md) | written (10 chapters and an afterword), Russian original |
-| 07–14 | see [README.md](README.md) | | [network](plans/network.ru.md) | planned; 08 *Scale* and 14 *Capacity* next |
+| 07 | Hands That Are Needed | Analyn, caregiver, a nursing home near Nagoya | [plan](plans/07-hands-that-are-needed.ru.md) | written (9 chapters and an afterword), Russian original |
+| 08–14 | see [README.md](README.md) | | [network](plans/network.ru.md) | planned; 08 *Scale* and 14 *Capacity* next |
 
 The order of writing, if not all are written (network §2): 02 and 03 (the family core), 08 and 14 (capital and
 politics), 05 (a poor country), 04 (the precedent), 12 (the machine's view), the rest as wished.
