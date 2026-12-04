@@ -37,7 +37,7 @@ practical guide for a person in the hero's trade.
 | 06 | Long Haul | Seryoga, truck driver (b. 1983) | the United States | physical work that the machine takes piece by piece | [ru](ru/06-long-haul/README.md) | *(pending)* |
 | 07 | Hands That Are Needed | Analyn, caregiver (b. 1992) | Japan | work of which there is more | [ru](ru/07-hands-that-are-needed/README.md) | *(pending)* |
 | 08 | Scale | Ethan, founder and billionaire (b. 1992) | San Francisco | the crest of the wave: capital | [ru](ru/08-scale/README.md) | *(pending)* |
-| 09 | Friend | Semyon's daughter (b. 2020) | Stockholm | growing up inside the change | *(planned)* | |
+| 09 | Friend | Semyon's daughter (b. 2020) | Stockholm | growing up inside the change | [ru](ru/09-friend/README.md) | *(pending)* |
 | 10 | Go-Between | Petra, job-centre officer (b. 1975) | Baden-Württemberg | the state that helps the displaced and is displaced itself | *(planned)* | |
 | 11 | Field | Vitya, farmer (b. 1980) | a village near Ulyanovsk | the machine that fills the emptiness | *(planned)* | |
 | 12 | Log | an AI agent of shared memory | Semyon's retail chain | a machine that tries too | *(planned)* | |
@@ -52,8 +52,9 @@ afterword. 05 is written in full: ten night shifts from September 2016 to the au
 Japan, and an afterword. 06 is written in full: ten days on the road or near it, from January 2016 to the autumn of
 2036, and an afterword. 07 is written in full: nine days in a nursing home near Nagoya and one on Bohol, from December
 2019 to the autumn of 2036, and an afterword. 08 is written in full: ten days from March 2025 to the autumn of 2036,
-in Ohio, Austin and San Francisco, each opening with what the hero said in public that day, and an afterword. All
-eight are Russian originals; the English translations are pending. 09–14 are planned: their
+in Ohio, Austin and San Francisco, each opening with what the hero said in public that day, and an afterword. 09 is written in full: nine days in
+Stockholm from December 2026 to the autumn of 2036, each named after the heroine's age, from six to sixteen, and an
+afterword. All nine are Russian originals; the English translations are pending. 10–14 are planned: their
 plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
@@ -77,7 +78,7 @@ plans and the network that links them are in [`plans/`](plans/) (in Russian, the
 
 The stories are not by Andrey Gordienko, the author of the original articles 01–15 of the series. Each story names
 the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand*, *Expected Result*,
-*Tolerance*, *Drawing Board*, *Cebu Shift*, *Long Haul* and *Hands That Are Needed* were written by
+*Tolerance*, *Drawing Board*, *Cebu Shift*, *Long Haul*, *Hands That Are Needed*, *Scale* and *Friend* were written by
 **Claude Opus 5.5**, an AI model made by
 Anthropic. Their afterwords say so as well: a story about AI tools, written by an AI made by a company that makes such
 tools, has an interest, and the reader may take a tenth off its forecast.
