@@ -38,7 +38,7 @@ practical guide for a person in the hero's trade.
 | 07 | Hands That Are Needed | Analyn, caregiver (b. 1992) | Japan | work of which there is more | [ru](ru/07-hands-that-are-needed/README.md) | *(pending)* |
 | 08 | Scale | Ethan, founder and billionaire (b. 1992) | San Francisco | the crest of the wave: capital | [ru](ru/08-scale/README.md) | *(pending)* |
 | 09 | Friend | Semyon's daughter (b. 2020) | Stockholm | growing up inside the change | [ru](ru/09-friend/README.md) | *(pending)* |
-| 10 | Go-Between | Petra, job-centre officer (b. 1975) | Baden-Württemberg | the state that helps the displaced and is displaced itself | *(planned)* | |
+| 10 | Go-Between | Petra, job-centre officer (b. 1975) | Baden-Württemberg | the state that helps the displaced and is displaced itself | [ru](ru/10-go-between/README.md) | *(pending)* |
 | 11 | Field | Vitya, farmer (b. 1980) | a village near Ulyanovsk | the machine that fills the emptiness | *(planned)* | |
 | 12 | Log | an AI agent of shared memory | Semyon's retail chain | a machine that tries too | *(planned)* | |
 | 13 | Lab | Mira, AI researcher (b. 1994) | San Francisco | the source of the wave, from inside | *(planned)* | |
@@ -54,7 +54,9 @@ Japan, and an afterword. 06 is written in full: ten days on the road or near it,
 2019 to the autumn of 2036, and an afterword. 08 is written in full: ten days from March 2025 to the autumn of 2036,
 in Ohio, Austin and San Francisco, each opening with what the hero said in public that day, and an afterword. 09 is written in full: nine days in
 Stockholm from December 2026 to the autumn of 2036, each named after the heroine's age, from six to sixteen, and an
-afterword. All nine are Russian originals; the English translations are pending. 10–14 are planned: their
+afterword. 10 is written in full: ten working days of an employment adviser in a small town in Baden-Württemberg,
+from August 2025 to the autumn of 2036, each opening with a client's card, and an afterword. All ten are Russian
+originals; the English translations are pending. 11–14 are planned: their
 plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
