@@ -42,7 +42,7 @@ practical guide for a person in the hero's trade.
 | 11 | Field | Vitya, farmer (b. 1980) | a village near Ulyanovsk | the machine that fills the emptiness | [ru](ru/11-field/README.md) | *(pending)* |
 | 12 | Log | an AI agent of shared memory | Semyon's retail chain | a machine that tries too | [ru](ru/12-log/README.md) | *(pending)* |
 | 13 | Lab | Mira, AI researcher (b. 1994) | San Francisco | the source of the wave, from inside | [ru](ru/13-lab/README.md) | *(pending)* |
-| 14 | Capacity | Ingrid, mayor, then member of parliament (b. 1979) | the north of Sweden | a politician: one decision for thousands | *(planned)* | |
+| 14 | Capacity | Ingrid, mayor, then member of parliament (b. 1979) | the north of Sweden | a politician: one decision for thousands | [ru](ru/14-capacity/README.md) | *(pending)* |
 
 **Status:** 01 is written in full: fourteen chapters, from November 2026 back to 2010 and forward to the autumn of
 2036, and an afterword. 02 is written in full: twelve chapters, from November 2011 to the autumn of 2036, and an
@@ -61,9 +61,11 @@ with the number of people left in the village, and an afterword. 12 is written i
 keeps the file on how Semyon decides, from December 2031 to the autumn of 2036, told in its own log lines and file
 versions, and an afterword. 13 is written in full: ten release days of a researcher who checks models before they
 go out, in a fictional AI lab in San Francisco, from March 2023 to the autumn of 2036, each opening with a line from
-the new model's description, and an afterword. All thirteen are Russian originals; the English translations are
-pending. 14 is planned: its plan and the network that links the stories are in [`plans/`](plans/) (in Russian, the
-language of the originals).
+the new model's description, and an afterword. 14 is written in full: ten days of votes and meetings of the head of
+a small fictional town near Luleå that bets on data centres, later a member of parliament, from March 2025 to the
+autumn of 2036, each opening with an extract from the minutes, and an afterword. All fourteen are Russian
+originals; the English translations are pending. The plans and the network that links the stories are in
+[`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
 
@@ -86,7 +88,7 @@ language of the originals).
 
 The stories are not by Andrey Gordienko, the author of the original articles 01–15 of the series. Each story names
 the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand*, *Expected Result*,
-*Tolerance*, *Drawing Board*, *Cebu Shift*, *Long Haul*, *Hands That Are Needed*, *Scale*, *Friend*, *Go-Between*, *Field*, *Log* and *Lab* were
+*Tolerance*, *Drawing Board*, *Cebu Shift*, *Long Haul*, *Hands That Are Needed*, *Scale*, *Friend*, *Go-Between*, *Field*, *Log*, *Lab* and *Capacity* were
 written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say so as well: a story about AI tools, written by an AI made by a company that makes such
 tools, has an interest, and the reader may take a tenth off its forecast.
 
