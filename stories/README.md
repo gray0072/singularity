@@ -40,7 +40,7 @@ practical guide for a person in the hero's trade.
 | 09 | Friend | Semyon's daughter (b. 2020) | Stockholm | growing up inside the change | [ru](ru/09-friend/README.md) | *(pending)* |
 | 10 | Go-Between | Petra, job-centre officer (b. 1975) | Baden-Württemberg | the state that helps the displaced and is displaced itself | [ru](ru/10-go-between/README.md) | *(pending)* |
 | 11 | Field | Vitya, farmer (b. 1980) | a village near Ulyanovsk | the machine that fills the emptiness | [ru](ru/11-field/README.md) | *(pending)* |
-| 12 | Log | an AI agent of shared memory | Semyon's retail chain | a machine that tries too | *(planned)* | |
+| 12 | Log | an AI agent of shared memory | Semyon's retail chain | a machine that tries too | [ru](ru/12-log/README.md) | *(pending)* |
 | 13 | Lab | Mira, AI researcher (b. 1994) | San Francisco | the source of the wave, from inside | *(planned)* | |
 | 14 | Capacity | Ingrid, mayor, then member of parliament (b. 1979) | the north of Sweden | a politician: one decision for thousands | *(planned)* | |
 
@@ -57,8 +57,10 @@ Stockholm from December 2026 to the autumn of 2036, each named after the heroine
 afterword. 10 is written in full: ten working days of an employment adviser in a small town in Baden-Württemberg,
 from August 2025 to the autumn of 2036, each opening with a client's card, and an afterword. 11 is written in full: nine days of a farmer in a village
 near Ulyanovsk, from September 2024 to the autumn of 2036, each opening with a dry summary of the season that ends
-with the number of people left in the village, and an afterword. All eleven are Russian originals; the English
-translations are pending. 12–14 are planned: their
+with the number of people left in the village, and an afterword. 12 is written in full: six days of the agent that
+keeps the file on how Semyon decides, from December 2031 to the autumn of 2036, told in its own log lines and file
+versions, and an afterword. All twelve are Russian originals; the English translations are pending. 13–14 are
+planned: their
 plans and the network that links them are in [`plans/`](plans/) (in Russian, the language of the originals).
 
 ## How the stories relate to each other and to the series
@@ -82,9 +84,8 @@ plans and the network that links them are in [`plans/`](plans/) (in Russian, the
 
 The stories are not by Andrey Gordienko, the author of the original articles 01–15 of the series. Each story names
 the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand*, *Expected Result*,
-*Tolerance*, *Drawing Board*, *Cebu Shift*, *Long Haul*, *Hands That Are Needed*, *Scale* and *Friend* were written by
-**Claude Opus 5.5**, an AI model made by
-Anthropic. Their afterwords say so as well: a story about AI tools, written by an AI made by a company that makes such
+*Tolerance*, *Drawing Board*, *Cebu Shift*, *Long Haul*, *Hands That Are Needed*, *Scale*, *Friend*, *Go-Between*, *Field* and *Log* were
+written by **Claude Opus 5.5**, an AI model made by Anthropic. Their afterwords say so as well: a story about AI tools, written by an AI made by a company that makes such
 tools, has an interest, and the reader may take a tenth off its forecast.
 
 All characters and the companies they work for are invented, as is everything that happens after November 2026 and
