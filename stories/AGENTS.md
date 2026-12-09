@@ -33,7 +33,7 @@ afterword only with its plain meaning next to it.
 **Who writes them.** Not Andrey Gordienko, and not the models that wrote the dialogues unless they say so: each
 story names the model that wrote it at the end of its last chapter and of its afterword. *Not a Line by Hand* (01),
 *Expected Result* (02), *Tolerance* (03), *Drawing Board* (04), *Cebu Shift* (05), *Long Haul* (06), *Hands That
-Are Needed* (07), *Scale* (08), *Friend* (09), *Go-Between* (10), *Field* (11) and *Log* (12) were
+Are Needed* (07), *Scale* (08), *Friend* (09), *Go-Between* (10), *Field* (11), *Log* (12) and *Lab* (13) were
 written by **Claude Opus 5.5** (Anthropic) in November and December 2026.
 
 | № | Story | Hero | Plan | State |
@@ -50,7 +50,8 @@ written by **Claude Opus 5.5** (Anthropic) in November and December 2026.
 | 10 | Go-Between | Petra, job-centre officer, Baden-Württemberg | [plan](plans/10-go-between.ru.md) | written (10 chapters and an afterword), Russian original |
 | 11 | Field | Vitya, farmer, a village near Ulyanovsk | [plan](plans/11-field.ru.md) | written (9 chapters and an afterword), Russian original |
 | 12 | Log | the agent of shared memory, Semyon's retail chain | [plan](plans/12-log.ru.md) | written (6 chapters and an afterword), Russian original |
-| 13–14 | see [README.md](README.md) | | [network](plans/network.ru.md) | planned |
+| 13 | Lab | Mira, AI researcher, San Francisco | [plan](plans/13-lab.ru.md) | written (10 chapters and an afterword), Russian original |
+| 14 | see [README.md](README.md) | | [network](plans/network.ru.md) | planned |
 
 The order of writing, if not all are written (network §2): 02 and 03 (the family core), 08 and 14 (capital and
 politics), 05 (a poor country), 04 (the precedent), 12 (the machine's view), the rest as wished.
